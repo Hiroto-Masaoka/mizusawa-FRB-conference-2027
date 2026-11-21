@@ -430,7 +430,7 @@ def place_row(item, extra=""):
 
 
 def hotel_rows():
-    items = sorted((h for h in guide["hotels"] if h.get("verified")), key=lambda h: km(h["lat"], h["lng"]))
+    items = [h for h in guide["hotels"] if h.get("verified")]  # data/guide.json の並び順のまま
     return "".join(place_row(h) + "</li>" for h in items)
 
 
