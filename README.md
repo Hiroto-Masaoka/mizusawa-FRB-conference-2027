@@ -30,3 +30,8 @@ FRB Workshop in Mizusawa(2027年2月、国立天文台 水沢VLBI観測所)の�
 - `build.py` … HTML生成  /  `src/` … CSS・JS(`assets/` にコピーされる)
 - `docs/` … 設計ドキュメント(要件、デザインコンセプト、デザインシステムなど)
 - 公開: GitHub Pages(Settings → Pages → Branch: main / root)
+
+## 画像の追加(許諾が済んだものだけ)
+- **論文の図**: `data/research.json` の `figure`(`assets/` 配下の画像パス)・`figure_alt`・`figure_credit` に入れる。著者本人か、出版社の許諾があるものだけ。空欄の間は点列の模擬図が出る。
+- **講演者の写真**: `data/speakers.json` の `photo`・`photoCredit` に入れる。本人の承諾を得てから。空欄の間はイニシャル表示。
+- **参加登録フォーム**: `tools/create_registration_form.gs` を Google Apps Script で実行すると作れる。作成後、公開用URLを `data/event.json` の `registerUrl` に入れる。
