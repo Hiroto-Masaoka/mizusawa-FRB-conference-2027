@@ -355,17 +355,17 @@ STAGE = {
 
 def participants_section():
     ps = parts["participants"]
-    if ps:
-        rows = "".join(
-            f'<tr><th scope="row">{e(p["name"])}</th><td>{e(p["affiliation"])}</td>'
-            f'<td>{L(STAGE.get(p.get("stage", "other"), STAGE["other"]))}</td></tr>' for p in ps)
-        upd = f'<p class="note">{L({"ja": "最終更新", "en": "Last updated"})}: {e(parts["updated"] or "")}</p>' if parts.get("updated") else ""
-        body = (f'<p class="count"><strong>{len(ps)}</strong> {L({"ja": "名が掲載に同意されています", "en": "participants have agreed to be listed"})}</p>{upd}'
-                f'<div class="tbl-wrap"><table class="tbl"><thead><tr><th>{L({"ja": "氏名", "en": "Name"})}</th>'
-                f'<th>{L({"ja": "所属", "en": "Affiliation"})}</th><th>{L({"ja": "区分", "en": "Status"})}</th></tr></thead>'
-                f'<tbody>{rows}</tbody></table></div>')
-    else:
-        body = f'<p class="empty">{L({"ja": "参加登録が始まったら、掲載に同意された方のお名前と所属をここに表示します。", "en": "Once registration opens, the names and affiliations of participants who agree to be listed will appear here."})}</p>'
+    endpoint = parts.get("endpoint")
+    rows = "".join(f'<tr><th scope="row">{e(p["name"])}</th><td>{e(p["affiliation"])}</td></tr>' for p in ps)
+    attrs = f' data-endpoint="{e(endpoint)}"' if endpoint else ""
+    hid = lambda cond: " hidden" if cond else ""
+    body = (f'<div id="plist"{attrs}>'
+            f'<p class="empty" id="p-empty"{hid(bool(ps))}>{L({"ja": "参加登録が始まったら、掲載に同意された方のお名前と所属をここに表示します。", "en": "Once registration opens, the names and affiliations of participants who agree to be listed will appear here."})}</p>'
+            f'<div id="p-live"{hid(not ps)}>'
+            f'<p class="count"><strong id="p-count">{len(ps)}</strong> {L({"ja": "名が掲載に同意されています", "en": "participants have agreed to be listed"})}</p>'
+            f'<div class="tbl-wrap"><table class="tbl"><thead><tr><th>{L({"ja": "氏名", "en": "Name"})}</th>'
+            f'<th>{L({"ja": "所属", "en": "Affiliation"})}</th></tr></thead><tbody id="p-body">{rows}</tbody></table></div>'
+            f'</div></div>')
     return f'''
 <section class="sec participants" id="participants" aria-labelledby="participants-h">
   {room(5, "参加者", "Participants")}
@@ -574,8 +574,9 @@ def main():
     privacy_body = (header().replace('href="#', 'href="../#') + '<main id="main" class="doc">' + f'''
 <section class="sec doc-in">
   <h1 class="lead">{L({"ja": "個人情報の取り扱い", "en": "Privacy"})}</h1>
-  <p>{L({"ja": "参加者一覧には、掲載に同意された方の氏名・所属・区分(学生/ポスドク/教員など)だけを表示します。メールアドレスなどの連絡先や、登録フォームのその他の回答は、このサイトに載せません。", "en": "The participant list shows only the name, affiliation and status (student, postdoc, faculty and so on) of people who agreed to be listed. Email addresses and other answers from the registration form are never shown on this site."})}</p>
+  <p>{L({"ja": "参加者一覧には、掲載に同意された方の氏名と所属だけを表示します。メールアドレスなどの連絡先や、登録フォームのその他の回答は、このサイトに載せません。", "en": "The participant list shows only the name and affiliation of people who agreed to be listed. Email addresses and other answers from the registration form are never shown on this site."})}</p>
   <p>{L({"ja": "掲載の取り下げ、訂正は、世話人へメールでご連絡ください。確認でき次第、速やかに反映します。", "en": "To be removed or corrected, email the organizers. Changes are made promptly once confirmed."})}</p>
+  <p>{L({"ja": "参加者一覧は、登録フォームの回答からGoogle Apps Scriptを通して自動で表示されます。一覧を開いたとき、お使いのブラウザがGoogleのサーバーに接続します。", "en": "The participant list is generated automatically from the registration form through Google Apps Script. When the list loads, your browser connects to Google's servers."})}</p>
   <p>{L({"ja": "このサイトはアクセス解析やCookieを使いません。", "en": "This site uses no analytics and no cookies."})}</p>
   <p>{L({"ja": "連絡先", "en": "Contact"})}: <a href="mailto:{e(ev["contact"]["email"])}">{e(ev["contact"]["email"])}</a></p>
   <p><a href="../">{L({"ja": "トップへ戻る", "en": "Back to the top page"})}</a></p>

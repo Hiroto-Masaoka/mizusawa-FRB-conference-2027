@@ -35,3 +35,6 @@ FRB Workshop in Mizusawa(2027年2月、国立天文台 水沢VLBI観測所)の�
 - **論文の図**: `data/research.json` の `figure`(`assets/` 配下の画像パス)・`figure_alt`・`figure_credit` に入れる。著者本人か、出版社の許諾があるものだけ。空欄の間は点列の模擬図が出る。
 - **講演者の写真**: `data/speakers.json` の `photo`・`photoCredit` に入れる。本人の承諾を得てから。空欄の間はイニシャル表示。
 - **参加登録フォーム**: `tools/create_registration_form.gs` を Google Apps Script で実行すると作れる。作成後、公開用URLを `data/event.json` の `registerUrl` に入れる。
+
+## 参加者一覧の自動更新
+`tools/participants_api.gs` を回答スプレッドシートの Apps Script に貼り、ウェブアプリとしてデプロイする(手順はファイル先頭)。出てきたURLを `data/participants.json` の `endpoint` に入れて build・push すると、以後はフォームの回答から自動で一覧が変わる。出るのは「掲載してよい」と答えた人の氏名と所属だけ。

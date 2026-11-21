@@ -317,3 +317,4 @@ html[data-lang="en"] .o-group h3 { font-family: var(--serif-en); }
 .cd-live { margin-left: 0; display: inline-block; padding: .2em .7em; border: 1px solid rgba(255,255,255,.4); font-size: 1.15rem; }
 
 .ack { margin-top: 28px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.18); font-size: .88rem; max-width: 56em; }
+[hidden] { display: none !important; }

@@ -176,3 +176,27 @@
     var rt; window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(function () { build(); draw(cols); }, 200); });
   }
 })();
+
+/* 参加者一覧: endpoint(Google Apps Script)があれば、掲載に同意した人の氏名・所属を読み込む */
+(function () {
+  var box = document.getElementById("plist");
+  if (!box || !box.dataset.endpoint || !window.fetch) return;
+  var done = false;
+  setTimeout(function () { done = true; }, 10000);
+  fetch(box.dataset.endpoint, { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (d) {
+      if (done || !d || !Array.isArray(d.participants) || !d.participants.length) return;
+      var body = document.getElementById("p-body");
+      body.textContent = "";
+      d.participants.forEach(function (p) {
+        var tr = document.createElement("tr"), th = document.createElement("th"), td = document.createElement("td");
+        th.scope = "row"; th.textContent = String(p.name || ""); td.textContent = String(p.affiliation || "");
+        tr.appendChild(th); tr.appendChild(td); body.appendChild(tr);
+      });
+      document.getElementById("p-count").textContent = d.participants.length;
+      document.getElementById("p-empty").hidden = true;
+      document.getElementById("p-live").hidden = false;
+    })
+    .catch(function () { /* 失敗しても、ページに載っている一覧(または案内文)のまま */ });
+})();

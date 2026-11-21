@@ -1,5 +1,5 @@
 {
-  "_note": "掲載に同意した参加者のみ。name / affiliation / stage だけを入れる(メール等は絶対に入れない)。stage は student / postdoc / faculty / other のいずれか。",
-  "updated": null,
-  "participants": []
+  "_note": "endpoint に Apps Script のウェブアプリURL(tools/participants_api.gs)を入れると、参加者一覧が自動で更新される。participants は、endpoint が無いときや読み込みに失敗したときの手動の一覧(同意した人の name / affiliation だけ)。メール等は絶対に入れない。",
+  "participants": [],
+  "endpoint": null
 }
