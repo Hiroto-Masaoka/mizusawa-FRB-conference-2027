@@ -44,8 +44,8 @@
   "deadlines": [
     {
       "label": {
-        "ja": "旅費補助を希望する方の登録",
-        "en": "Registration (if you request travel support)"
+        "ja": "旅費補助を希望する方の登録・講演申込",
+        "en": "Registration and talk submission (if you request travel support)"
       },
       "date": {
         "ja": "2026年12月25日(金)",
@@ -54,8 +54,8 @@
     },
     {
       "label": {
-        "ja": "口頭発表の申し込み",
-        "en": "Oral presentation submission"
+        "ja": "一般口頭発表の申し込み",
+        "en": "Regular oral presentation submission"
       },
       "date": {
         "ja": "2027年1月20日(水)",
@@ -73,7 +73,6 @@
       }
     }
   ],
-  "generalRegisterDeadline": null,
   "reception": {
     "ja": "1日目(2月17日)18:30–20:30、鬼剣舞水沢店",
     "en": "Day 1 (Feb 17), 18:30–20:30, Onikenbai Mizusawa"

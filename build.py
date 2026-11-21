@@ -393,7 +393,6 @@ def register_section():
   <h2 id="register-h" class="lead">{L({"ja": "参加登録", "en": "Registration"})}</h2>
   <dl class="reg-list">
     {"".join(dl(d["label"], d["date"]) for d in ev["deadlines"])}
-    {dl({"ja": "一般の参加登録の締切", "en": "General registration deadline"}, ev.get("generalRegisterDeadline"))}
     <div><dt>{L({"ja": "参加費", "en": "Fee"})}</dt><dd>{L(ev["fee"])}</dd></div>
     <div><dt>{L({"ja": "懇親会", "en": "Reception"})}</dt><dd>{L(ev["reception"])}</dd></div>
     <div><dt>{L({"ja": "オンライン参加", "en": "Online"})}</dt><dd>{L(ev["online"])}</dd></div>
