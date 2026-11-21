@@ -262,8 +262,23 @@ html[data-lang="en"] .s-main h3 { font-family: var(--serif-en); }
 @media (min-width: 900px) {
   .guide-grid { grid-template-columns: repeat(6, 1fr); }
   .g-venue { grid-column: span 4; grid-row: span 3; padding: 32px; }
-  .g-card:not(.g-venue) { grid-column: span 2; }
+  .g-card:not(.g-venue):not(.g-wide) { grid-column: span 2; }
+  .g-wide { grid-column: 1 / -1; }
+  .places { grid-template-columns: repeat(2, 1fr); gap: 0 32px; }
 }
+
+.g-sub { font-size: 1rem; margin: 22px 0 4px; }
+.keyaki { padding: 16px 18px; background: #fff; border-left: 4px solid var(--cyan); max-width: 44em; }
+.keyaki-name { font-weight: 600; }
+.places { display: grid; grid-template-columns: 1fr; margin-top: 12px; }
+.place { padding: 12px 0; border-top: 1px solid var(--hairline); }
+.pl-main { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.pl-name { font-weight: 600; }
+.pl-kind { font-size: .85rem; color: var(--ink-2); }
+.meal { font-size: .78rem; padding: 1px 8px; border: 1px solid var(--cyan-text); color: var(--cyan-text); }
+.meal-dinner { border-color: var(--violet); color: var(--violet); }
+.pl-dist, .pl-link, .pl-note { font-size: .86rem; color: var(--ink-2); margin-top: 2px; }
+.g-src { margin-top: 18px; font-size: .85rem; max-width: 52em; }
 
 /* Organizers */
 .o-list { display: grid; gap: 0; max-width: 760px; }

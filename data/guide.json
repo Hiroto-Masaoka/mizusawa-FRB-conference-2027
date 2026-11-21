@@ -1,0 +1,38 @@
+{
+  "_note": "宿泊・食事のリスト。出典はGoogleマップ(2026-11-22取得)。place_id から地図リンクを生成し、観測所からの直線距離はbuild.pyが計算する。食事の昼/夜の区分は世話人の指定、定休日はGoogleマップの通常営業時間に基づく。verified が false の項目は表示しない(世話人の確認待ち)。",
+  "observatory": { "lat": 39.1335, "lng": 141.1330 },
+  "keyaki": {
+    "name": { "ja": "けやき会館(水沢VLBI観測所の宿泊施設)", "en": "Keyaki Kaikan (guest house of Mizusawa VLBI Observatory)" },
+    "text": {
+      "ja": "観測所の宿泊施設「けやき会館」も利用できます。人数に限りがあるため、旅費補助を受ける方と学生を優先します。",
+      "en": "Keyaki Kaikan, the guest house of the observatory, is also available. Space is limited, so we give priority to participants who receive travel support and to students."
+    },
+    "apply": {
+      "ja": "利用を希望する方は、参加登録フォームの「けやき会館の希望」欄でお知らせください。",
+      "en": "To request a room, use the Keyaki Kaikan question in the registration form."
+    }
+  },
+  "hotels": [
+    { "name": { "ja": "ホテルルートイン奥州", "en": "Hotel Route-Inn Oshu" }, "place_id": "ChIJxw-7oXJKj18ROffAkPrEbqc", "lat": 39.1414815, "lng": 141.1406674, "verified": true },
+    { "name": { "ja": "プラザイン水沢", "en": "Plaza Inn Mizusawa" }, "place_id": "ChIJ1_VsWT5Kj18Rc0lzpC2wOBk", "lat": 39.1486657, "lng": 141.1501381, "verified": true },
+    { "name": { "ja": "水沢グランドホテル", "en": "Mizusawa Grand Hotel" }, "place_id": "ChIJYWlXcHJKj18Re7arv6lCm4o", "lat": 39.1400362, "lng": 141.1427607, "verified": true },
+    { "name": { "ja": "水沢サンパレスホテル", "en": "Mizusawa Sun Palace Hotel" }, "place_id": "ChIJKWgX9m1Kj18RVEglu-uxny8", "lat": 39.1396158, "lng": 141.14412, "verified": true },
+    { "name": { "ja": "水沢グリーンホテル", "en": "Mizusawa Green Hotel" }, "place_id": "ChIJSZskAm5Kj18RekKW_QJZkmw", "lat": 39.1390027, "lng": 141.1452921, "verified": true },
+    { "name": { "ja": "みずさわ北ホテル", "en": "Mizusawa Kita Hotel" }, "place_id": "ChIJ1z2BkG1Kj18RNd5n89-AWJU", "lat": 39.1405574, "lng": 141.1431057, "verified": true },
+    { "name": { "ja": "水明荘", "en": "Suimeiso" }, "place_id": "ChIJMxbJAhNKj18RARaxx7N4iKE", "lat": 39.1441692, "lng": 141.1411777, "verified": true },
+    { "name": { "ja": "青木旅館", "en": "Aoki Ryokan" }, "place_id": "ChIJ1d6_i3FKj18RQ6zpbfGmMqM", "lat": 39.1383064, "lng": 141.1434961, "verified": true },
+    { "name": { "ja": "Guesthouse Matsumura", "en": "Guesthouse Matsumura" }, "place_id": "ChIJiQAh4nFKj18RfBTX7XmsA4s", "lat": 39.1379586, "lng": 141.1433609, "verified": true },
+    { "name": { "ja": "薬師堂温泉", "en": "Yakushido Onsen" }, "place_id": "ChIJXxgtrp1Jj18RXfqCHJ7qTf0", "lat": 39.1727058, "lng": 141.1391647, "verified": true }
+  ],
+  "restaurants": [
+    { "name": { "ja": "まちの駅", "en": "Machi no Eki (Mizusawa Tourism & Products Center)" }, "kind": { "ja": "物産館・食事", "en": "Local products and meals" }, "meals": ["lunch"], "place_id": "ChIJ3xqKe3RKj18RkZmoTe8yOF0", "lat": 39.1384272, "lng": 141.1374406, "verified": true },
+    { "name": { "ja": "どん丸", "en": "Donmaru" }, "kind": { "ja": "海鮮丼", "en": "Seafood rice bowls" }, "meals": ["lunch"], "note": { "ja": "持ち帰り中心との口コミがあります。店内で食べられるかは、お店でご確認ください。", "en": "Reviews describe it as mainly takeout. Please check whether you can eat in." }, "place_id": "ChIJ33mlV7BLj18RxNF-IUWaMiQ", "lat": 39.1377723, "lng": 141.1376317, "verified": true },
+    { "name": { "ja": "ナヴォーナ", "en": "Navona" }, "kind": { "ja": "イタリアン・洋食", "en": "Italian and Western" }, "meals": ["lunch", "dinner"], "closed": { "ja": "火曜休み", "en": "Closed Tuesdays" }, "place_id": "ChIJt7o2ynNKj18RBCLxBZNO3UE", "lat": 39.1386362, "lng": 141.1408495, "verified": true },
+    { "name": { "ja": "キッチンあんどう", "en": "Kitchen Ando" }, "kind": { "ja": "洋食", "en": "Western" }, "meals": ["lunch", "dinner"], "closed": { "ja": "火・水曜休み。木曜は昼のみ(開催初日の2月17日は水曜です)", "en": "Closed Tuesdays and Wednesdays; Thursdays lunch only (Feb 17, the first day, is a Wednesday)" }, "place_id": "ChIJ_TleMXVKj18RItG9QL9clyE", "lat": 39.1396941, "lng": 141.1394725, "verified": true },
+    { "name": { "ja": "ライオン食堂", "en": "Lion Shokudo" }, "kind": { "ja": "食堂", "en": "Casual restaurant" }, "meals": ["lunch", "dinner"], "closed": { "ja": "日曜休み", "en": "Closed Sundays" }, "place_id": "ChIJ8Sr6YTBLj18RZNItRbh2VB0", "lat": 39.1373645, "lng": 141.143134, "verified": true },
+    { "name": { "ja": "まんぷく食堂", "en": "Manpuku Shokudo" }, "kind": { "ja": "定食・居酒屋", "en": "Set meals and izakaya" }, "meals": ["lunch", "dinner"], "closed": { "ja": "月曜休み", "en": "Closed Mondays" }, "place_id": "ChIJY8AVrnFKj18R7VfNirf5kWc", "lat": 39.1370711, "lng": 141.1447403, "verified": true },
+    { "name": { "ja": "レンガ屋", "en": "Rengaya" }, "kind": { "ja": "喫茶・軽食", "en": "Cafe and light meals" }, "meals": ["lunch"], "closed": { "ja": "日曜休み", "en": "Closed Sundays" }, "place_id": "ChIJqTNNS21Kj18RaLfDN0_2HHQ", "lat": 39.1423495, "lng": 141.1412424, "verified": true },
+    { "name": { "ja": "龍園", "en": "Ryuen" }, "kind": { "ja": "焼肉", "en": "Yakiniku" }, "meals": ["dinner"], "note": { "ja": "人気店です。予約をお勧めします。", "en": "A popular place; booking ahead is safer." }, "place_id": "ChIJ3UfLbHFKj18RsGqV0ouaceM", "lat": 39.1368644, "lng": 141.1423999, "verified": true },
+    { "name": { "ja": "科弥", "en": "Kaya" }, "kind": { "ja": "", "en": "" }, "meals": ["dinner"], "place_id": "", "lat": 0, "lng": 0, "verified": false, "_note": "Googleマップで「科弥」を検索すると、寿司・和食の「Yashina」(ChIJBYQ3WnFKj18RzsC8SG8j7C0, 袋町5-20)が出た。同じ店か世話人に確認してから place_id, kind, 英語名を入れ、verified を true にする。" }
+  ]
+}

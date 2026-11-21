@@ -16,6 +16,7 @@ FRB Workshop in Mizusawa(2027年2月、国立天文台 水沢VLBI観測所)の�
 | `data/research.json` | Latest Research。**ADS/arXiv/DOIで照合し `verified: true` にしたものだけ表示** |
 | `data/organizers.json` | 世話人(SOC/LOCの区分は未定) |
 | `data/participants.json` | 参加者一覧。**掲載に同意した人の name / affiliation / stage だけ** |
+| `data/guide.json` | 宿泊・食事のリスト(Googleマップの place_id)。`verified: false` は表示されない |
 | `data/updates.json` | 更新情報(フッター) |
 | `data/credits.json` | 画像の出典(全画像に出典を明示する) |
 

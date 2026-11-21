@@ -12,6 +12,7 @@ import json
 import math
 import shutil
 from html import escape
+from urllib.parse import quote
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -31,6 +32,7 @@ organizers_data = load("organizers")
 parts = load("participants")
 updates = load("updates")["items"]
 credits = load("credits")["items"]
+guide = load("guide")
 
 
 # ---------- helpers ----------
@@ -400,6 +402,55 @@ def register_section():
 
 
 # ---------- guide ----------
+
+def km(lat, lng):
+    """観測所からの直線距離(km)。目安として使う。"""
+    o = guide["observatory"]
+    r = 6371.0
+    p1, p2 = math.radians(o["lat"]), math.radians(lat)
+    dphi = p2 - p1
+    dl = math.radians(lng - o["lng"])
+    a = math.sin(dphi / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return 2 * r * math.asin(math.sqrt(a))
+
+
+def map_link(item):
+    q = quote(item["name"]["en"])
+    return f"https://www.google.com/maps/search/?api=1&query={q}&query_place_id={item['place_id']}"
+
+
+def place_row(item, extra=""):
+    d = km(item["lat"], item["lng"])
+    dist = L({"ja": f"観測所から直線で約{d:.1f} km", "en": f"About {d:.1f} km from the observatory (straight line)"})
+    name = item["name"]
+    return (f'<li class="place"><div class="pl-main"><span class="pl-name">{L(name)}</span>{extra}</div>'
+            f'<p class="pl-dist">{dist}</p>'
+            f'<p class="pl-link"><a href="{e(map_link(item))}" rel="noopener" target="_blank">'
+            f'{L({"ja": "Googleマップで開く(新しいタブ)", "en": "Open in Google Maps (new tab)"})}</a></p>')
+
+
+def hotel_rows():
+    items = sorted((h for h in guide["hotels"] if h.get("verified")), key=lambda h: km(h["lat"], h["lng"]))
+    return "".join(place_row(h) + "</li>" for h in items)
+
+
+def food_rows():
+    meal = {"lunch": {"ja": "昼", "en": "Lunch"}, "dinner": {"ja": "夜", "en": "Dinner"}}
+    out = ""
+    for r in guide["restaurants"]:
+        if not r.get("verified"):
+            continue
+        tags = "".join(f'<span class="meal meal-{m}">{L(meal[m])}</span>' for m in r["meals"])
+        extra = f'<span class="pl-kind">{L(r["kind"])}</span>{tags}'
+        row = place_row(r, extra)
+        if r.get("closed"):
+            row += f'<p class="pl-note">{L(r["closed"])}</p>'
+        if r.get("note"):
+            row += f'<p class="pl-note">{L(r["note"])}</p>'
+        out += row + "</li>"
+    return out
+
+
 def guide_section():
     return f'''
 <section class="sec guide" id="guide" aria-labelledby="guide-h">
@@ -413,13 +464,22 @@ def guide_section():
       <p><a href="{e(ev["mapUrl"])}" rel="noopener" target="_blank">{L({"ja": "Googleマップで開く(新しいタブ)", "en": "Open in Google Maps (new tab)"})}</a></p>
       <p class="muted">{L({"ja": "交通手段と所要時間は、後日掲載します。", "en": "Transport options and travel times will be posted later."})}</p>
     </article>
-    <article id="stay" class="g-card">
+    <article id="stay" class="g-card g-wide">
       <h3>{L({"ja": "宿泊", "en": "Accommodation"})}</h3>
-      <p class="muted">{L({"ja": "近隣のホテルと予約リンクは、現地の世話人が確認でき次第掲載します。", "en": "Nearby hotels and booking links will be added after the local organizers have checked them."})}</p>
+      <div class="keyaki">
+        <p class="keyaki-name">{L(guide["keyaki"]["name"])}</p>
+        <p>{L(guide["keyaki"]["text"])}</p>
+        <p class="muted">{L(guide["keyaki"]["apply"])}</p>
+      </div>
+      <h4 class="g-sub">{L({"ja": "水沢の宿泊施設", "en": "Hotels in Mizusawa"})}</h4>
+      <ul class="places">{hotel_rows()}</ul>
+      <p class="muted g-src">{L({"ja": "施設の選定と地図はGoogleマップによります。料金・空室・予約は各施設でご確認ください。2月は雪の可能性があり、観測所までの移動手段は後日掲載します。", "en": "Places and maps come from Google Maps. Please check rates, availability and booking with each facility. February can be snowy; how to get to the observatory will be posted later."})}</p>
     </article>
-    <article id="food" class="g-card">
-      <h3>{L({"ja": "食事", "en": "Food and drink"})}</h3>
-      <p class="muted">{L({"ja": "昼食・夕食のおすすめと、地元の味を紹介する予定です。", "en": "We plan to share lunch and dinner suggestions and local specialties."})}</p>
+    <article id="food" class="g-card g-wide">
+      <h3>{L({"ja": "おすすめの食事", "en": "Where to eat"})}</h3>
+      <p class="muted">{L({"ja": "世話人が選んだ9軒のうち、確認できた店を掲載しています。", "en": "Places chosen by the organizers, listed once checked."})}</p>
+      <ul class="places">{food_rows()}</ul>
+      <p class="muted g-src">{L({"ja": "定休日はGoogleマップの通常営業時間に基づく目安です。臨時休業や時間の変更があるため、お出かけ前にご確認ください。", "en": "Closed days are based on the regular hours shown on Google Maps and may change. Please check before you go."})}</p>
     </article>
     <article id="excursion" class="g-card">
       <h3>{L({"ja": "エクスカーション", "en": "Excursion"})}</h3>
