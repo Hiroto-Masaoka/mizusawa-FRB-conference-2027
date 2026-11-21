@@ -1,0 +1,43 @@
+{
+  "_note": "日程・会場が確定したら dateConfirmed を true にし、start/end(YYYY-MM-DD)と dateLabel、venue を更新する。未確定の間はカウントダウンは表示されない。",
+  "title": {
+    "ja": "高速電波バースト研究会",
+    "en": "FRB Workshop in Mizusawa"
+  },
+  "subtitle": {
+    "ja": "観測と理論による統合的理解と展望",
+    "en": "Toward an Integrated Understanding through Observations and Theory"
+  },
+  "tagline": {
+    "ja": "届く時刻はそれぞれ。同じ一つの信号を、みんなで読み解く。",
+    "en": "Different arrival times. One signal."
+  },
+  "dateConfirmed": false,
+  "start": null,
+  "end": null,
+  "dateLabel": {
+    "ja": "2027年2月(日程は確定次第掲載)",
+    "en": "February 2027 (dates to be announced)"
+  },
+  "venue": {
+    "ja": "国立天文台 水沢VLBI観測所(岩手県奥州市)",
+    "en": "Mizusawa VLBI Observatory, NAOJ (Oshu, Iwate, Japan)"
+  },
+  "venueNote": {
+    "ja": "会場の詳細は確定次第掲載します。",
+    "en": "Venue details will be posted once confirmed."
+  },
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B0%B4%E6%B2%A2VLBI%E8%A6%B3%E6%B8%AC%E6%89%80",
+  "registerUrl": null,
+  "registerDeadline": null,
+  "abstractDeadline": null,
+  "fee": {
+    "ja": "参加費は無料です。懇親会は別途費用がかかります(金額は未定)。",
+    "en": "Participation is free. The reception has a separate fee (amount to be announced)."
+  },
+  "contact": {
+    "name": { "ja": "正岡 滉翔", "en": "Hiroto Masaoka" },
+    "email": "hmasaoka@g.ecc.u-tokyo.ac.jp"
+  },
+  "heroPhoto": null
+}

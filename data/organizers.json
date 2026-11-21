@@ -1,0 +1,65 @@
+{
+  "_note": "申請書の世話人。SOC/LOCの区分と役割は未定。所属は申請書時点。掲載は本人了承を確認すること。 英語表記が日本語のままの人は、ローマ字表記を本人に確認してから差し替える。",
+  "members": [
+    {
+      "name": {
+        "ja": "正岡 滉翔",
+        "en": "Hiroto Masaoka"
+      },
+      "affiliation": {
+        "ja": "東京大学 大学院理学研究科",
+        "en": "The University of Tokyo"
+      }
+    },
+    {
+      "name": {
+        "ja": "本間 希樹",
+        "en": "Mareki Honma"
+      },
+      "affiliation": {
+        "ja": "国立天文台 水沢VLBI観測所",
+        "en": "Mizusawa VLBI Observatory, NAOJ"
+      }
+    },
+    {
+      "name": {
+        "ja": "橋本 哲也",
+        "en": "橋本 哲也"
+      },
+      "affiliation": {
+        "ja": "国立中興大学(台湾)",
+        "en": "National Chung Hsing University, Taiwan"
+      }
+    },
+    {
+      "name": {
+        "ja": "岩田 悠平",
+        "en": "岩田 悠平"
+      },
+      "affiliation": {
+        "ja": "国立天文台 水沢VLBI観測所",
+        "en": "Mizusawa VLBI Observatory, NAOJ"
+      }
+    },
+    {
+      "name": {
+        "ja": "橋山 和明",
+        "en": "橋山 和明"
+      },
+      "affiliation": {
+        "ja": "国立天文台 水沢VLBI観測所",
+        "en": "Mizusawa VLBI Observatory, NAOJ"
+      }
+    },
+    {
+      "name": {
+        "ja": "和田 知己",
+        "en": "和田 知己"
+      },
+      "affiliation": {
+        "ja": "東北大学 天文学教室",
+        "en": "Tohoku University"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "_note": "確定済みの招待講演者のみ。氏名は2026-11-21に主催者から受領(姓のみ・敬称略)。affiliation / talk / field / photo / photoCredit は本人確認後に追加する。",
+  "speakers": [
+    { "name": "本間" },
+    { "name": "赤堀" },
+    { "name": "小林" },
+    { "name": "土屋" },
+    { "name": "岩井" },
+    { "name": "高橋" },
+    { "name": "木坂" },
+    { "name": "榎戸" }
+  ]
+}

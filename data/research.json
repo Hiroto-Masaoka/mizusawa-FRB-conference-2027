@@ -1,0 +1,50 @@
+{
+  "_note": "掲載前に ADS / arXiv / DOI で書誌情報を照合し verified を true にする。図は著者の許諾があるものだけ(許諾が無い間は figure を空にすると模擬の点列が出る)。2026-11-21: 下の3件は検索で書誌情報を確認済み(summaryは要約者=Claudeが原文アブストラクトから作成。著者確認はまだ)。",
+  "items": [
+    {
+      "id": "masaoka-2026-icecat1",
+      "title": "Constraints on the Physical Association between ICECAT1 Neutrinos and Fast Radio Bursts Using the Second CHIME/FRB Catalogue",
+      "authors": "Masaoka, H., Hashimoto, T., Yamasaki, S., Iwata, Y., Wada, T., et al.",
+      "venue": "arXiv preprint (arXiv:2603.24983)",
+      "year": 2026,
+      "summary_ja": "第2期CHIME/FRBカタログとIceCubeのニュートリノ警報を時間・位置で照合。有意なFRBとの対応は見つからず、ニュートリノと電波の光度比に上限を与えた。",
+      "summary_en": "Cross-matches the Second CHIME/FRB Catalogue with IceCube neutrino alerts in time and position. No significant association is found, and upper limits are set on the neutrino-to-radio luminosity ratio of FRBs.",
+      "figure": "",
+      "figure_credit": "",
+      "figure_alt": "",
+      "links": { "arxiv": "https://arxiv.org/abs/2603.24983" },
+      "source": "curated",
+      "verified": true
+    },
+    {
+      "id": "ikebe-2023-20201124a",
+      "title": "Detection of a bright burst from the repeating fast radio burst 20201124A at 2 GHz",
+      "authors": "Ikebe, S., Takefuji, K., Terasawa, T., Eie, S., et al.",
+      "venue": "Publications of the Astronomical Society of Japan, 75, 199",
+      "year": 2023,
+      "summary_ja": "臼田64m望遠鏡のS帯で、活発な反復FRB 20201124Aの明るいバーストを検出。日本の施設で観測された初のFRBで、スペクトル指数に上限(α=-2.14)を与えた。",
+      "summary_en": "A bright burst from the active repeating FRB 20201124A, detected in the S band with the Usuda 64 m telescope. It is the first FRB observed with a Japanese facility, and it constrains the spectral index (α = -2.14, an upper limit).",
+      "figure": "",
+      "figure_credit": "",
+      "figure_alt": "",
+      "links": { "ads": "https://ui.adsabs.harvard.edu/abs/2023PASJ...75..199I", "arxiv": "https://arxiv.org/abs/2211.13835", "doi": "https://doi.org/10.1093/pasj/psac101" },
+      "source": "curated",
+      "verified": true
+    },
+    {
+      "id": "goto-2025-burstt",
+      "title": "高速電波バースト(FRB)の起源を明らかに ― 台湾BURSTTの紹介",
+      "authors": "後藤友嗣, 橋本哲也, 正岡滉翔",
+      "venue": "天文月報 118巻8号, 484",
+      "year": 2025,
+      "summary_ja": "台湾の電波干渉計BURSTTの解説記事。位置決定精度が1秒角以下になり、母銀河の特定やリピーターの判別が進むことへの期待を述べる。",
+      "summary_en": "A Japanese-language review of BURSTT, the radio interferometer in Taiwan. It explains how sub-arcsecond localization should help identify host galaxies and tell repeaters from one-off bursts.",
+      "figure": "",
+      "figure_credit": "",
+      "figure_alt": "",
+      "links": { "url": "https://www.asj.or.jp/jp/activities/geppou/item/118-8_484.pdf" },
+      "source": "curated",
+      "verified": true
+    }
+  ]
+}
