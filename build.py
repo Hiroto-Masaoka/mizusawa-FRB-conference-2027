@@ -392,10 +392,11 @@ def register_section():
   {room(6, "参加登録", "Registration")}
   <h2 id="register-h" class="lead">{L({"ja": "参加登録", "en": "Registration"})}</h2>
   <dl class="reg-list">
-    {dl({"ja": "登録の締切", "en": "Registration deadline"}, ev.get("registerDeadline"))}
-    {dl({"ja": "講演申し込みの締切", "en": "Talk submission deadline"}, ev.get("abstractDeadline"))}
+    {"".join(dl(d["label"], d["date"]) for d in ev["deadlines"])}
+    {dl({"ja": "一般の参加登録の締切", "en": "General registration deadline"}, ev.get("generalRegisterDeadline"))}
     <div><dt>{L({"ja": "参加費", "en": "Fee"})}</dt><dd>{L(ev["fee"])}</dd></div>
-    {dl({"ja": "懇親会(日時・場所)", "en": "Reception (date and place)"}, None)}
+    <div><dt>{L({"ja": "懇親会", "en": "Reception"})}</dt><dd>{L(ev["reception"])}</dd></div>
+    <div><dt>{L({"ja": "オンライン参加", "en": "Online"})}</dt><dd>{L(ev["online"])}</dd></div>
   </dl>
   <div class="reg-cta">{cta}</div>
   <p class="reg-contact">{L({"ja": "連絡先", "en": "Contact"})}: <a href="mailto:{e(ev["contact"]["email"])}">{e(ev["contact"]["email"])}</a></p>
@@ -532,6 +533,7 @@ def footer():
       <ul class="credits">{cr}</ul>
     </div>
   </div>
+  <p class="ack">{L(ev["acknowledgement"])}</p>
   <p class="copy">&copy; 2027 {L({"ja": "高速電波バースト研究会 世話人", "en": "FRB Workshop organizers"})}</p>
 </footer>'''
 

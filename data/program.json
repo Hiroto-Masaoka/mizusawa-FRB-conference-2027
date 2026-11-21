@@ -69,8 +69,8 @@
         {
           "id": "poster",
           "kind": "poster",
-          "start": "17:45",
-          "end": "19:00",
+          "start": "17:40",
+          "end": "18:25",
           "title": {
             "ja": "ポスター発表",
             "en": "Poster session"
@@ -78,6 +78,16 @@
           "about": {
             "ja": "学生の発表を中心に、10〜20件ほどを予定しています。",
             "en": "Mainly student presentations, about 10–20 posters."
+          }
+        },
+        {
+          "id": "reception",
+          "kind": "other",
+          "start": "18:30",
+          "end": "20:30",
+          "title": {
+            "ja": "懇親会(鬼剣舞水沢店)",
+            "en": "Reception (Onikenbai Mizusawa)"
           }
         }
       ],
@@ -182,8 +192,8 @@
     }
   ],
   "reception": {
-    "ja": "懇親会を予定しています。日時・場所・費用は未定です。",
-    "en": "A reception is planned. Date, place and fee are to be announced."
+    "ja": "懇親会は1日目の18:30から20:30まで、鬼剣舞水沢店で行います。費用は未定です。",
+    "en": "The reception is on Day 1, 18:30–20:30, at Onikenbai Mizusawa. The fee is to be announced."
   },
   "posterNote": {
     "ja": "1日目は昼に始まり、3日目は昼に終わります。東京からの日帰り往復はできませんが、前泊・後泊は要りません。学生の口頭発表も歓迎します。調整のうえ、ポスター発表をお願いする場合があります。",

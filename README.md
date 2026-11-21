@@ -10,7 +10,7 @@ FRB Workshop in Mizusawa(2027年2月、国立天文台 水沢VLBI観測所)の�
 
 | ファイル | 内容 |
 |---|---|
-| `data/event.json` | 日程・会場・締切・連絡先・登録フォームURL・ヒーロー写真 |
+| `data/event.json` | 日程・会場・締切(`deadlines`)・懇親会・オンライン案内・助成の謝辞・連絡先・登録フォームURL・ヒーロー写真 |
 | `data/program.json` | 3日間のプログラム(講演者は承諾確認後に追加) |
 | `data/speakers.json` | 招待講演者(所属・題目・写真は本人確認後に追加) |
 | `data/research.json` | Latest Research。**ADS/arXiv/DOIで照合し `verified: true` にしたものだけ表示** |

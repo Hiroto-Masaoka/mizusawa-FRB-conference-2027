@@ -29,8 +29,6 @@
   },
   "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B0%B4%E6%B2%A2VLBI%E8%A6%B3%E6%B8%AC%E6%89%80",
   "registerUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdNjJb6mE4dVzaVKgjccK4RuEej_ckRbI3fFML8wak_gZoenA/viewform",
-  "registerDeadline": null,
-  "abstractDeadline": null,
   "fee": {
     "ja": "参加費は無料です。懇親会は別途費用がかかります(金額は未定)。",
     "en": "Participation is free. The reception has a separate fee (amount to be announced)."
@@ -42,5 +40,50 @@
     },
     "email": "hmasaoka@g.ecc.u-tokyo.ac.jp"
   },
-  "heroPhoto": null
+  "heroPhoto": null,
+  "deadlines": [
+    {
+      "label": {
+        "ja": "旅費補助を希望する方の登録",
+        "en": "Registration (if you request travel support)"
+      },
+      "date": {
+        "ja": "2026年12月25日(金)",
+        "en": "December 25, 2026"
+      }
+    },
+    {
+      "label": {
+        "ja": "口頭発表の申し込み",
+        "en": "Oral presentation submission"
+      },
+      "date": {
+        "ja": "2027年1月20日(水)",
+        "en": "January 20, 2027"
+      }
+    },
+    {
+      "label": {
+        "ja": "ポスター発表の申し込み",
+        "en": "Poster presentation submission"
+      },
+      "date": {
+        "ja": "2027年2月10日(水)",
+        "en": "February 10, 2027"
+      }
+    }
+  ],
+  "generalRegisterDeadline": null,
+  "reception": {
+    "ja": "1日目(2月17日)18:30–20:30、鬼剣舞水沢店",
+    "en": "Day 1 (Feb 17), 18:30–20:30, Onikenbai Mizusawa"
+  },
+  "online": {
+    "ja": "Zoomで参加できます。参加リンクは、参加登録のときにお知らせしたメールアドレスへお送りします。",
+    "en": "You can join online by Zoom. The link will be sent by email to the address you give at registration."
+  },
+  "acknowledgement": {
+    "ja": "本研究集会は、2026年度 国立天文台研究集会 (NAOJ-RCC-2601-0210) の助成からの支援を受け開催いたします。",
+    "en": "This workshop is held with support from a FY2026 NAOJ research workshop grant (NAOJ-RCC-2601-0210)."
+  }
 }
