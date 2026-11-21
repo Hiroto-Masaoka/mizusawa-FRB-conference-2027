@@ -1,5 +1,5 @@
 {
-  "_note": "時間枠とセッション主題は申請書の案に基づく。講演者・題目は承諾確認後に items に追加する(未承諾の氏名は入れない)。",
+  "_note": "時間枠とセッション主題は申請書の案を、2026-11-22に「1日目は昼開始・3日目は昼終了・ポスター・エクスカーション約3時間」の方針で組み直した暫定案。講演者・題目は承諾確認後に追加する。学生の氏名などは載せない。",
   "days": [
     {
       "label": "Day 1",
@@ -7,18 +7,28 @@
         {
           "id": "reg1",
           "kind": "other",
-          "start": "09:00",
-          "end": "09:30",
+          "start": "12:00",
+          "end": "13:00",
           "title": {
-            "ja": "受付・開会",
-            "en": "Registration and opening"
+            "ja": "受付",
+            "en": "Registration"
+          }
+        },
+        {
+          "id": "open",
+          "kind": "other",
+          "start": "13:00",
+          "end": "13:15",
+          "title": {
+            "ja": "開会",
+            "en": "Opening"
           }
         },
         {
           "id": "s1",
           "kind": "obs",
-          "start": "09:30",
-          "end": "10:45",
+          "start": "13:15",
+          "end": "14:30",
           "title": {
             "ja": "BURSTT",
             "en": "BURSTT"
@@ -31,8 +41,8 @@
         {
           "id": "s2",
           "kind": "obs",
-          "start": "11:00",
-          "end": "12:00",
+          "start": "14:45",
+          "end": "15:45",
           "title": {
             "ja": "日本のFRB観測",
             "en": "FRB observations in Japan"
@@ -43,20 +53,10 @@
           }
         },
         {
-          "id": "lunch1",
-          "kind": "break",
-          "start": "12:00",
-          "end": "14:00",
-          "title": {
-            "ja": "昼食",
-            "en": "Lunch"
-          }
-        },
-        {
           "id": "s3",
           "kind": "obs",
-          "start": "14:00",
-          "end": "15:30",
+          "start": "16:00",
+          "end": "17:30",
           "title": {
             "ja": "FRBの多波長観測",
             "en": "Multiwavelength observations of FRBs"
@@ -67,17 +67,17 @@
           }
         },
         {
-          "id": "s4",
-          "kind": "obs",
-          "start": "15:45",
-          "end": "17:30",
+          "id": "poster",
+          "kind": "poster",
+          "start": "17:45",
+          "end": "19:00",
           "title": {
-            "ja": "コンパクト天体の観測",
-            "en": "Observations of compact objects"
+            "ja": "ポスター発表",
+            "en": "Poster session"
           },
           "about": {
-            "ja": "コンパクト天体研究の手法や理解を、FRBにどう生かすか。",
-            "en": "How methods and insights from compact-object studies apply to FRBs."
+            "ja": "学生の発表を中心に、10〜20件ほどを予定しています。",
+            "en": "Mainly student presentations, about 10–20 posters."
           }
         }
       ],
@@ -90,10 +90,24 @@
       "label": "Day 2",
       "sessions": [
         {
+          "id": "s4",
+          "kind": "obs",
+          "start": "09:30",
+          "end": "11:00",
+          "title": {
+            "ja": "コンパクト天体の観測",
+            "en": "Observations of compact objects"
+          },
+          "about": {
+            "ja": "コンパクト天体研究の手法や理解を、FRBにどう生かすか。",
+            "en": "How methods and insights from compact-object studies apply to FRBs."
+          }
+        },
+        {
           "id": "s5",
           "kind": "theory",
-          "start": "09:30",
-          "end": "12:00",
+          "start": "11:15",
+          "end": "12:30",
           "title": {
             "ja": "FRB/コンパクト天体の理論",
             "en": "Theory of FRBs and compact objects"
@@ -106,7 +120,7 @@
         {
           "id": "lunch2",
           "kind": "break",
-          "start": "12:00",
+          "start": "12:30",
           "end": "14:00",
           "title": {
             "ja": "昼食",
@@ -123,8 +137,8 @@
             "en": "Excursion"
           },
           "about": {
-            "ja": "行き先は未定です。決まり次第お知らせします。",
-            "en": "Destination to be announced."
+            "ja": "水沢VLBI観測所の見学とアンテナ見学(約3時間、調整可)。木村ひさし記念館の見学は調整中です。",
+            "en": "A tour of Mizusawa VLBI Observatory and its antennas (about 3 hours, adjustable). A visit to the Kimura Hisashi Memorial Museum is being arranged."
           }
         }
       ],
@@ -140,14 +154,24 @@
           "id": "s6",
           "kind": "theory",
           "start": "09:30",
-          "end": "12:30",
+          "end": "11:45",
           "title": {
             "ja": "FRBと銀河天文学・宇宙論",
             "en": "FRBs, galaxy astronomy and cosmology"
           },
           "about": {
-            "ja": "ALMA、すばる望遠鏡などとの連携を議論します。講演申し込み状況により延長する場合があります。",
-            "en": "Collaboration with facilities such as ALMA and Subaru. The session may be extended depending on the number of talk submissions."
+            "ja": "ALMA、すばる望遠鏡などとの連携を議論します。",
+            "en": "Collaboration with facilities such as ALMA and Subaru."
+          }
+        },
+        {
+          "id": "close",
+          "kind": "other",
+          "start": "11:45",
+          "end": "12:00",
+          "title": {
+            "ja": "閉会",
+            "en": "Closing"
           }
         }
       ],
@@ -160,5 +184,9 @@
   "reception": {
     "ja": "懇親会を予定しています。日時・場所・費用は未定です。",
     "en": "A reception is planned. Date, place and fee are to be announced."
+  },
+  "posterNote": {
+    "ja": "1日目は昼に始まり、3日目は昼に終わります。東京からの日帰り往復はできませんが、前泊・後泊は要りません。学生の口頭発表も歓迎します。調整のうえ、ポスター発表をお願いする場合があります。",
+    "en": "The workshop starts at noon on Day 1 and ends at noon on Day 3, so participants from Tokyo need no extra night before or after. Student talks are welcome; depending on the schedule we may ask students to present posters."
   }
 }

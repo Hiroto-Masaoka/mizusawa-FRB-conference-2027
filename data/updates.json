@@ -3,6 +3,13 @@
     {
       "date": "2026-11-22",
       "text": {
+        "ja": "プログラム案を更新しました(1日目は昼開始、3日目は昼終了。ポスター発表とエクスカーションを追加)。",
+        "en": "Updated the draft program: starts at noon on Day 1, ends at noon on Day 3, with a poster session and an observatory excursion."
+      }
+    },
+    {
+      "date": "2026-11-22",
+      "text": {
         "ja": "参加登録フォームを公開しました。",
         "en": "The registration form is now open."
       }

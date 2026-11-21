@@ -263,6 +263,7 @@ KIND_LABEL = {
     "theory": {"ja": "理論", "en": "Theory"},
     "break": {"ja": "休憩", "en": "Break"},
     "excursion": {"ja": "エクスカーション", "en": "Excursion"},
+    "poster": {"ja": "ポスター", "en": "Poster"},
     "other": {"ja": "運営", "en": "Admin"},
 }
 
@@ -295,7 +296,7 @@ def program_section():
             f'<div class="overview" aria-hidden="true"><span class="ov-axis">9:00</span>{bar}<span class="ov-axis ov-end">18:00</span></div>'
             f'<ol class="sessions">{"".join(rows)}</ol></div>')
     legend = "".join(
-        f'<li><span class="sw sw-{k}"></span>{L(KIND_LABEL[k])}</li>' for k in ("obs", "theory", "excursion", "break"))
+        f'<li><span class="sw sw-{k}"></span>{L(KIND_LABEL[k])}</li>' for k in ("obs", "theory", "poster", "excursion", "break"))
     return f'''
 <section class="sec program" id="program" aria-labelledby="program-h">
   {room(3, "プログラム", "Program")}
@@ -307,6 +308,7 @@ def program_section():
   <div class="tabs" role="tablist" aria-label="Days">{"".join(tabs)}</div>
   {"".join(panels)}
   <ul class="legend">{legend}</ul>
+  <p class="reception">{L(program["posterNote"])}</p>
   <p class="reception">{L(program["reception"])}</p>
 </section>'''
 
@@ -483,8 +485,8 @@ def guide_section():
     </article>
     <article id="excursion" class="g-card">
       <h3>{L({"ja": "エクスカーション", "en": "Excursion"})}</h3>
-      <p>{L({"ja": "2日目の午後に予定しています。", "en": "Planned for the afternoon of Day 2."})}</p>
-      <p class="muted">{L({"ja": "行き先は未定です。", "en": "Destination to be announced."})}</p>
+      <p>{L({"ja": "2日目の午後(約3時間)に、水沢VLBI観測所の見学とアンテナ見学を予定しています。", "en": "On the afternoon of Day 2 (about 3 hours): a tour of Mizusawa VLBI Observatory and its antennas."})}</p>
+      <p class="muted">{L({"ja": "木村ひさし記念館の見学は調整中です。", "en": "A visit to the Kimura Hisashi Memorial Museum is being arranged."})}</p>
     </article>
   </div>
 </section>'''
