@@ -27,7 +27,7 @@ ev = load("event")
 program = load("program")
 speakers = load("speakers")["speakers"]
 research = load("research")["items"]
-organizers = load("organizers")["members"]
+organizers_data = load("organizers")
 parts = load("participants")
 updates = load("updates")["items"]
 credits = load("credits")["items"]
@@ -271,7 +271,7 @@ def program_section():
         did = f"day{di + 1}"
         tabs.append(
             f'<button type="button" role="tab" id="tab-{did}" aria-controls="panel-{did}" '
-            f'aria-selected="{"true" if di == 0 else "false"}" tabindex="{0 if di == 0 else -1}">{e(day["label"])}</button>')
+            f'aria-selected="{"true" if di == 0 else "false"}" tabindex="{0 if di == 0 else -1}">{e(day["label"])} <span class="tab-date">{L(day["date"])}</span></button>')
         t0, t1 = 9 * 60, 18 * 60
         bar = "".join(
             f'<span class="blk blk-{s["kind"]}" style="left:{(mins(s["start"]) - t0) / (t1 - t0) * 100:.2f}%;'
@@ -313,25 +313,29 @@ def program_section():
 def speakers_section():
     cards = []
     for s in speakers:
-        photo = ""
         if s.get("photo"):
-            photo = (f'<img src="{e(s["photo"])}" alt="" loading="lazy" width="320" height="400">'
+            photo = (f'<img src="{e(s["photo"])}" alt="" loading="lazy" width="320" height="256">'
                      f'<span class="sp-credit">{e(s.get("photoCredit", ""))}</span>')
         else:
             photo = f'<span class="mono-plate" aria-hidden="true">{e(s["name"][0])}</span>'
         detail = ""
         if s.get("affiliation"):
             detail += f'<p class="sp-aff">{L(s["affiliation"])}</p>'
+        if s.get("field"):
+            detail += f'<p class="sp-field">{L(s["field"])}</p>'
         if s.get("talk"):
-            detail += f'<p class="sp-talk">{L(s["talk"])}</p>'
-        if not detail:
-            detail = f'<p class="sp-tba">{L({"ja": "所属・講演題目は確定次第掲載", "en": "Affiliation and talk title to follow"})}</p>'
+            detail += (f'<p class="sp-talk"><span class="sp-talk-l">{L({"ja": "講演テーマ", "en": "Talk theme"})}</span> {L(s["talk"])}</p>')
+        else:
+            detail += f'<p class="sp-tba">{L({"ja": "講演題目は確定次第掲載", "en": "Talk title to follow"})}</p>'
+        if s.get("url"):
+            detail += (f'<p class="sp-link"><a href="{e(s["url"])}" rel="noopener" target="_blank">'
+                       f'{L({"ja": "プロフィール(新しいタブ)", "en": "Profile (new tab)"})}</a></p>')
         cards.append(f'<li class="sp">{photo}<h3>{e(s["name"])}</h3>{detail}</li>')
     return f'''
 <section class="sec speakers" id="speakers" aria-labelledby="speakers-h">
   {room(4, "招待講演者", "Invited speakers")}
   <h2 id="speakers-h" class="lead">{L({"ja": "招待講演者", "en": "Invited speakers"})}</h2>
-  <p class="note">{L({"ja": "お引き受けいただいた方々です(敬称略)。", "en": "These researchers have agreed to speak."})}</p>
+  <p class="note">{L({"ja": "お引き受けいただいた8名です(敬称略)。講演テーマは仮のもので、題目は決まり次第掲載します。", "en": "The eight researchers who have agreed to speak. Talk themes are provisional; titles will be posted when set."})}</p>
   <ul class="sp-grid">{"".join(cards)}</ul>
 </section>'''
 
@@ -407,7 +411,7 @@ def guide_section():
       <p>{L(ev["venue"])}</p>
       <p class="muted">{L(ev["venueNote"])}</p>
       <p><a href="{e(ev["mapUrl"])}" rel="noopener" target="_blank">{L({"ja": "Googleマップで開く(新しいタブ)", "en": "Open in Google Maps (new tab)"})}</a></p>
-      <p class="muted">{L({"ja": "交通手段と所要時間は、会場の確定後に掲載します。", "en": "Transport options and travel times will be added once the venue is confirmed."})}</p>
+      <p class="muted">{L({"ja": "交通手段と所要時間は、後日掲載します。", "en": "Transport options and travel times will be posted later."})}</p>
     </article>
     <article id="stay" class="g-card">
       <h3>{L({"ja": "宿泊", "en": "Accommodation"})}</h3>
@@ -428,15 +432,17 @@ def guide_section():
 
 # ---------- organizers ----------
 def organizers_section():
-    rows = "".join(
-        f'<li><span class="o-name">{L(m["name"])}</span><span class="o-aff">{L(m["affiliation"])}</span></li>'
-        for m in organizers)
+    groups = ""
+    for g in organizers_data["groups"]:
+        rows = "".join(
+            f'<li><span class="o-name">{L(m["name"])}</span><span class="o-aff">{L(m["affiliation"])}</span></li>'
+            for m in g["members"])
+        groups += f'<div class="o-group"><h3>{L(g["title"])}</h3><ul class="o-list">{rows}</ul></div>'
     return f'''
 <section class="sec organizers" id="organizers" aria-labelledby="organizers-h">
   {room(8, "世話人", "Organizers")}
   <h2 id="organizers-h" class="lead">{L({"ja": "世話人", "en": "Organizers"})}</h2>
-  <ul class="o-list">{rows}</ul>
-  <p class="note">{L({"ja": "科学組織委員会(SOC)と現地組織委員会(LOC)の構成は、決まり次第掲載します。", "en": "The scientific (SOC) and local (LOC) organizing committees will be listed once they are set."})}</p>
+  <div class="o-groups">{groups}</div>
 </section>'''
 
 
@@ -495,8 +501,8 @@ def page(body, title_ja, title_en, desc_ja, desc_en, prefix="", extra_cls=""):
 def main():
     title_ja = f'{ev["title"]["ja"]}:{ev["subtitle"]["ja"]}'
     title_en = f'{ev["title"]["en"]}: {ev["subtitle"]["en"]}'
-    desc_ja = "観測と理論の両面からFRB・パルサー研究を語り合う、国内の研究会。2027年2月、国立天文台 水沢VLBI観測所(岩手県奥州市)で開催予定。"
-    desc_en = "A Japanese workshop on FRBs and pulsars, bringing observation and theory together. Planned for February 2027 at Mizusawa VLBI Observatory, NAOJ (Oshu, Iwate)."
+    desc_ja = "観測と理論の両面からFRB・パルサー研究を語り合う、国内の研究会。2027年2月17日〜19日、国立天文台 水沢VLBI観測所(岩手県奥州市)。"
+    desc_en = "A Japanese workshop on FRBs and pulsars, bringing observation and theory together. February 17-19, 2027, at Mizusawa VLBI Observatory, NAOJ (Oshu, Iwate)."
     body = (header() + '<main id="main">' + hero() + about() + research_section() + program_section()
             + speakers_section() + participants_section() + register_section() + guide_section()
             + organizers_section() + "</main>" + footer())

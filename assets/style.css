@@ -288,3 +288,15 @@ html[data-lang="en"] .s-main h3 { font-family: var(--serif-en); }
 .doc-in p { margin-bottom: 1.1em; }
 
 @media print { .site-header, .menu, .car-ctl, .hero-media { display: none !important; } .night, .night-band, .hero { background: #fff !important; color: #000 !important; } }
+
+.tab-date { font-weight: 400; font-size: .82rem; margin-left: 4px; color: var(--ink-2); }
+.sp-aff { color: var(--ink); font-weight: 600; }
+.sp-field { margin-top: 2px; }
+.sp-talk { margin-top: 6px; }
+.sp-talk-l { display: block; font-size: .75rem; color: var(--ink-2); }
+.sp-link { margin-top: 6px; font-size: .85rem; }
+.o-groups { display: grid; gap: 40px; max-width: 760px; }
+.o-group h3 { font-family: var(--serif-ja); font-size: 1.2rem; margin-bottom: 8px; }
+html[data-lang="en"] .o-group h3 { font-family: var(--serif-en); }
+.cd-static { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.cd-live { margin-left: 0; display: inline-block; padding: .2em .7em; border: 1px solid rgba(255,255,255,.4); font-size: 1.15rem; }

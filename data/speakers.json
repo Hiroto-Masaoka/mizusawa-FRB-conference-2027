@@ -1,13 +1,124 @@
 {
-  "_note": "確定済みの招待講演者のみ。氏名は2026-11-21に主催者から受領(姓のみ・敬称略)。affiliation / talk / field / photo / photoCredit は本人確認後に追加する。",
+  "_note": "招待講演者(2026-11-21の招待講演者向けメールで確定)。talk は「講演テーマ」で、正式な講演題目ではない。題目が決まったら talk を更新する。写真は本人許諾後に photo / photoCredit を追加。",
   "speakers": [
-    { "name": "本間" },
-    { "name": "赤堀" },
-    { "name": "小林" },
-    { "name": "土屋" },
-    { "name": "岩井" },
-    { "name": "高橋" },
-    { "name": "木坂" },
-    { "name": "榎戸" }
+    {
+      "name": "本間希樹",
+      "affiliation": {
+        "ja": "国立天文台",
+        "en": "NAOJ"
+      },
+      "field": {
+        "ja": "電波天文学",
+        "en": "Radio astronomy"
+      },
+      "talk": {
+        "ja": "日本の低周波電波天文学の展望",
+        "en": "Prospects for low-frequency radio astronomy in Japan"
+      },
+      "url": "https://researchmap.jp/read0063265"
+    },
+    {
+      "name": "赤堀拓也",
+      "affiliation": {
+        "ja": "国立天文台",
+        "en": "NAOJ"
+      },
+      "field": {
+        "ja": "電波天文学",
+        "en": "Radio astronomy"
+      },
+      "talk": {
+        "ja": "SKA",
+        "en": "SKA"
+      },
+      "url": "https://researchmap.jp/akataku"
+    },
+    {
+      "name": "小林秀行",
+      "affiliation": {
+        "ja": "NARIT",
+        "en": "NARIT"
+      },
+      "field": {
+        "ja": "電波天文学",
+        "en": "Radio astronomy"
+      },
+      "talk": {
+        "ja": "低周波VLBIネットワーク",
+        "en": "Low-frequency VLBI network"
+      }
+    },
+    {
+      "name": "土屋史紀",
+      "affiliation": {
+        "ja": "東北大学",
+        "en": "Tohoku University"
+      },
+      "field": {
+        "ja": "電波天文学",
+        "en": "Radio astronomy"
+      },
+      "talk": {
+        "ja": "飯舘電波望遠鏡を用いた低周波電波天文学",
+        "en": "Low-frequency radio astronomy with the Iitate radio telescope"
+      },
+      "url": "https://researchmap.jp/tsuchiya_f?lang=ja"
+    },
+    {
+      "name": "岩井一正",
+      "affiliation": {
+        "ja": "名古屋大学",
+        "en": "Nagoya University"
+      },
+      "field": {
+        "ja": "電波天文学",
+        "en": "Radio astronomy"
+      },
+      "talk": {
+        "ja": "ISEEを用いた低周波電波天文学",
+        "en": "Low-frequency radio astronomy with ISEE"
+      },
+      "url": "https://www.isee.nagoya-u.ac.jp/~k.iwai/"
+    },
+    {
+      "name": "高橋慶太郎",
+      "affiliation": {
+        "ja": "熊本大学",
+        "en": "Kumamoto University"
+      },
+      "field": {
+        "ja": "PTA理論",
+        "en": "PTA theory"
+      },
+      "url": "https://researchmap.jp/KeitaroTakahashi"
+    },
+    {
+      "name": "木坂将太",
+      "affiliation": {
+        "ja": "広島大学",
+        "en": "Hiroshima University"
+      },
+      "field": {
+        "ja": "FRB・パルサーの電波理論",
+        "en": "Theory of FRB and pulsar radio emission"
+      },
+      "url": "https://nrid.nii.ac.jp/ja/nrid/1000010639107/"
+    },
+    {
+      "name": "榎戸輝揚",
+      "affiliation": {
+        "ja": "京都大学",
+        "en": "Kyoto University"
+      },
+      "field": {
+        "ja": "X線天文学",
+        "en": "X-ray astronomy"
+      },
+      "talk": {
+        "ja": "電波・X線コラボ観測",
+        "en": "Joint radio and X-ray observations"
+      },
+      "url": "https://researchmap.jp/teruaki_enoto"
+    }
   ]
 }
