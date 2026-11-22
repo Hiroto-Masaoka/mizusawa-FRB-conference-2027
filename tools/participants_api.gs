@@ -14,22 +14,42 @@
  *
  * 掲載の取り下げ: 回答スプレッドシートで、その人の「掲載」欄を「掲載しない」に直す
  *   (または行を削除する)と、すぐ消えます。
- * 質問名は「氏名」「所属機関」「講演タイトル」「参加者一覧への…」で始まるものを探します(後ろは変えてよい)。
+ * 質問名は「氏名」「所属機関」「講演タイトル」「参加者一覧…」(または英語の Name / Affiliation / Talk title / Listing)で始まるものを探します。
+ * うまく出ないときは、URLの末尾に ?debug=1 を付けて開くと、見出しと列の対応が分かります(個人情報は出ません)。
  * コードを直したときは、デプロイ → デプロイを管理 → 新バージョンで更新してください。
  */
-function doGet() {
+function doGet(e) {
   var sheet = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
   var rows = sheet.getDataRange().getValues();
   var head = rows[0].map(String);
-  function col(prefix) {
-    for (var i = 0; i < head.length; i++) if (head[i].indexOf(prefix) === 0) return i;
+  // 質問名の先頭(または含まれる語)で列を探す。日本語・英語どちらの見出しでも見つかるようにしている
+  function col(prefixes) {
+    for (var i = 0; i < head.length; i++)
+      for (var k = 0; k < prefixes.length; k++)
+        if (head[i].indexOf(prefixes[k]) === 0) return i;
     return -1;
   }
-  var cName = col('氏名'), cAff = col('所属機関'), cTitle = col('講演タイトル'), cOk = col('参加者一覧への');
+  var cName = col(['氏名', 'Name']);
+  var cAff = col(['所属機関', 'Affiliation']);
+  var cTitle = col(['講演タイトル', 'Talk title']);
+  var cOk = col(['参加者一覧', 'Listing']);
+  function agreed(v) {
+    var s = String(v).trim();
+    return s.indexOf('掲載してよい') === 0 || /^yes\b/i.test(s);
+  }
+  if (e && e.parameter && e.parameter.debug) {
+    // 診断用: 見出しと「掲載」欄の回答の種類だけを返す(氏名などは返さない)
+    var kinds = {};
+    if (cOk >= 0) for (var q = 1; q < rows.length; q++) { var v = String(rows[q][cOk]); kinds[v] = (kinds[v] || 0) + 1; }
+    return ContentService.createTextOutput(JSON.stringify({
+      headers: head, columns: { name: cName, affiliation: cAff, title: cTitle, consent: cOk },
+      rowCount: rows.length - 1, consentAnswers: kinds
+    })).setMimeType(ContentService.MimeType.JSON);
+  }
   var list = [], seen = {};
   if (cName >= 0 && cAff >= 0 && cOk >= 0) {
     for (var r = 1; r < rows.length; r++) {
-      if (String(rows[r][cOk]).indexOf('掲載してよい') !== 0) continue;
+      if (!agreed(rows[r][cOk])) continue;
       var name = String(rows[r][cName]).replace(/\s+/g, ' ').trim().slice(0, 80);
       var aff = String(rows[r][cAff]).replace(/\s+/g, ' ').trim().slice(0, 120);
       var title = cTitle >= 0 ? String(rows[r][cTitle]).replace(/\s+/g, ' ').trim().slice(0, 200) : '';
