@@ -1,5 +1,5 @@
 {
-  "_note": "endpoint に Apps Script のウェブアプリURL(tools/participants_api.gs)を入れると、参加者一覧が自動で更新される。participants は、endpoint が無いときや読み込みに失敗したときの手動の一覧(同意した人の name / affiliation だけ)。メール等は絶対に入れない。",
+  "_note": "endpoint に Apps Script のウェブアプリURL(tools/participants_api.gs)を入れると、参加者一覧が自動で更新される。participants は、endpoint が無いときや読み込みに失敗したときの手動の一覧(同意した人の name / affiliation / title だけ)。メール等は絶対に入れない。",
   "participants": [],
   "endpoint": "https://script.google.com/macros/s/AKfycbzKOJbzm3ugEVvZ74CAZa9PLGcWCWEcX73P8yyluJpKypAb3jMuirW1h8gQCk3l0x2l3A/exec"
 }

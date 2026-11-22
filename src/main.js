@@ -191,8 +191,9 @@
       body.textContent = "";
       d.participants.forEach(function (p) {
         var tr = document.createElement("tr"), th = document.createElement("th"), td = document.createElement("td");
-        th.scope = "row"; th.textContent = String(p.name || ""); td.textContent = String(p.affiliation || "");
-        tr.appendChild(th); tr.appendChild(td); body.appendChild(tr);
+        var tt = document.createElement("td");
+        th.scope = "row"; th.textContent = String(p.name || ""); td.textContent = String(p.affiliation || ""); tt.textContent = String(p.title || "");
+        tr.appendChild(th); tr.appendChild(td); tr.appendChild(tt); body.appendChild(tr);
       });
       document.getElementById("p-count").textContent = d.participants.length;
       document.getElementById("p-empty").hidden = true;

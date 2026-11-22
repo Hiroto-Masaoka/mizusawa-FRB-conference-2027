@@ -1,7 +1,7 @@
 /**
  * 参加者一覧を、サイトへ自動で渡す Google Apps Script(回答スプレッドシートに付ける)
  *
- * 渡すのは「掲載してよい」と答えた人の氏名と所属だけです。メールアドレスなどは出ません。
+ * 渡すのは「掲載してよい」と答えた人の氏名・所属・講演タイトルだけです。メールアドレスなどは出ません。
  *
  * 設定(初回だけ):
  *   1. 登録フォームの回答スプレッドシートを開く → 拡張機能 → Apps Script
@@ -14,6 +14,7 @@
  *
  * 掲載の取り下げ: 回答スプレッドシートで、その人の「掲載」欄を「掲載しない」に直す
  *   (または行を削除する)と、すぐ消えます。
+ * 質問名は「氏名」「所属機関」「講演タイトル」「参加者一覧への…」で始まるものを探します(後ろは変えてよい)。
  * コードを直したときは、デプロイ → デプロイを管理 → 新バージョンで更新してください。
  */
 function doGet() {
@@ -24,16 +25,17 @@ function doGet() {
     for (var i = 0; i < head.length; i++) if (head[i].indexOf(prefix) === 0) return i;
     return -1;
   }
-  var cName = col('氏名'), cAff = col('所属機関'), cOk = col('参加者一覧への氏名・所属の掲載');
+  var cName = col('氏名'), cAff = col('所属機関'), cTitle = col('講演タイトル'), cOk = col('参加者一覧への');
   var list = [], seen = {};
   if (cName >= 0 && cAff >= 0 && cOk >= 0) {
     for (var r = 1; r < rows.length; r++) {
       if (String(rows[r][cOk]).indexOf('掲載してよい') !== 0) continue;
       var name = String(rows[r][cName]).replace(/\s+/g, ' ').trim().slice(0, 80);
       var aff = String(rows[r][cAff]).replace(/\s+/g, ' ').trim().slice(0, 120);
+      var title = cTitle >= 0 ? String(rows[r][cTitle]).replace(/\s+/g, ' ').trim().slice(0, 200) : '';
       if (!name || seen[name + '|' + aff]) continue;
       seen[name + '|' + aff] = true;
-      list.push({ name: name, affiliation: aff });
+      list.push({ name: name, affiliation: aff, title: title });
     }
   }
   return ContentService

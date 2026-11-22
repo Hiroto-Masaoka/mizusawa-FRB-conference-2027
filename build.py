@@ -356,7 +356,7 @@ STAGE = {
 def participants_section():
     ps = parts["participants"]
     endpoint = parts.get("endpoint")
-    rows = "".join(f'<tr><th scope="row">{e(p["name"])}</th><td>{e(p["affiliation"])}</td></tr>' for p in ps)
+    rows = "".join(f'<tr><th scope="row">{e(p["name"])}</th><td>{e(p["affiliation"])}</td><td>{e(p.get("title", ""))}</td></tr>' for p in ps)
     attrs = f' data-endpoint="{e(endpoint)}"' if endpoint else ""
     hid = lambda cond: " hidden" if cond else ""
     body = (f'<div id="plist"{attrs}>'
@@ -364,7 +364,7 @@ def participants_section():
             f'<div id="p-live"{hid(not ps)}>'
             f'<p class="count"><strong id="p-count">{len(ps)}</strong> {L({"ja": "名が掲載に同意されています", "en": "participants have agreed to be listed"})}</p>'
             f'<div class="tbl-wrap"><table class="tbl"><thead><tr><th>{L({"ja": "氏名", "en": "Name"})}</th>'
-            f'<th>{L({"ja": "所属", "en": "Affiliation"})}</th></tr></thead><tbody id="p-body">{rows}</tbody></table></div>'
+            f'<th>{L({"ja": "所属", "en": "Affiliation"})}</th><th>{L({"ja": "講演タイトル", "en": "Talk title"})}</th></tr></thead><tbody id="p-body">{rows}</tbody></table></div>'
             f'</div></div>')
     return f'''
 <section class="sec participants" id="participants" aria-labelledby="participants-h">
@@ -574,7 +574,7 @@ def main():
     privacy_body = (header().replace('href="#', 'href="../#') + '<main id="main" class="doc">' + f'''
 <section class="sec doc-in">
   <h1 class="lead">{L({"ja": "個人情報の取り扱い", "en": "Privacy"})}</h1>
-  <p>{L({"ja": "参加者一覧には、掲載に同意された方の氏名と所属だけを表示します。メールアドレスなどの連絡先や、登録フォームのその他の回答は、このサイトに載せません。", "en": "The participant list shows only the name and affiliation of people who agreed to be listed. Email addresses and other answers from the registration form are never shown on this site."})}</p>
+  <p>{L({"ja": "参加者一覧には、掲載に同意された方の氏名・所属と、講演を申し込まれた方の講演タイトルだけを表示します。メールアドレスなどの連絡先や、登録フォームのその他の回答は、このサイトに載せません。", "en": "The participant list shows only the name, affiliation and (for those who submit a talk) the talk title of people who agreed to be listed. Email addresses and other answers from the registration form are never shown on this site."})}</p>
   <p>{L({"ja": "掲載の取り下げ、訂正は、世話人へメールでご連絡ください。確認でき次第、速やかに反映します。", "en": "To be removed or corrected, email the organizers. Changes are made promptly once confirmed."})}</p>
   <p>{L({"ja": "参加者一覧は、登録フォームの回答からGoogle Apps Scriptを通して自動で表示されます。一覧を開いたとき、お使いのブラウザがGoogleのサーバーに接続します。", "en": "The participant list is generated automatically from the registration form through Google Apps Script. When the list loads, your browser connects to Google's servers."})}</p>
   <p>{L({"ja": "このサイトはアクセス解析やCookieを使いません。", "en": "This site uses no analytics and no cookies."})}</p>
