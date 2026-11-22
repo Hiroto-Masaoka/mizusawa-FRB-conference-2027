@@ -571,7 +571,7 @@ def main():
             + organizers_section() + "</main>" + footer())
     (ROOT / "index.html").write_text(page(body, title_ja, title_en, desc_ja, desc_en), encoding="utf-8")
 
-    privacy_body = (header().replace('href="#', 'href="../#') + '<main id="main" class="doc">' + f'''
+    privacy_body = (header().replace('href="#', 'href="../index.html#') + '<main id="main" class="doc">' + f'''
 <section class="sec doc-in">
   <h1 class="lead">{L({"ja": "個人情報の取り扱い", "en": "Privacy"})}</h1>
   <p>{L({"ja": "参加者一覧には、掲載に同意された方の氏名・所属と、講演を申し込まれた方の講演タイトルだけを表示します。メールアドレスなどの連絡先や、登録フォームのその他の回答は、このサイトに載せません。", "en": "The participant list shows only the name, affiliation and (for those who submit a talk) the talk title of people who agreed to be listed. Email addresses and other answers from the registration form are never shown on this site."})}</p>
