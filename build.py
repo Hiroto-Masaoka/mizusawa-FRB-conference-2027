@@ -372,7 +372,7 @@ def participants_section():
   <h2 id="participants-h" class="lead">{L({"ja": "参加者", "en": "Who is coming"})}</h2>
   {body}
   <p class="note">{L({"ja": "掲載を希望した方だけを表示します。取り下げは", "en": "Only people who opted in are shown. To be removed, write to"})} <a href="mailto:{e(ev["contact"]["email"])}">{e(ev["contact"]["email"])}</a>
-  {L({"ja": "までご連絡ください。", "en": "."})} <a href="privacy/">{L({"ja": "個人情報の取り扱い", "en": "Privacy"})}</a></p>
+  {L({"ja": "までご連絡ください。", "en": "."})} <a href="privacy/index.html">{L({"ja": "個人情報の取り扱い", "en": "Privacy"})}</a></p>
 </section>'''
 
 
@@ -525,7 +525,7 @@ def footer():
       <p>{L(ev["contact"]["name"])}<br><a href="mailto:{e(ev["contact"]["email"])}">{e(ev["contact"]["email"])}</a></p>
       <h2 class="foot-h">{L({"ja": "関連リンク", "en": "Links"})}</h2>
       <p><a href="https://www.miz.nao.ac.jp/" rel="noopener" target="_blank">{L({"ja": "水沢VLBI観測所", "en": "Mizusawa VLBI Observatory"})}</a><br>
-      <a href="privacy/">{L({"ja": "個人情報の取り扱い", "en": "Privacy"})}</a></p>
+      <a href="privacy/index.html">{L({"ja": "個人情報の取り扱い", "en": "Privacy"})}</a></p>
     </div>
     <div>
       <h2 class="foot-h">{L({"ja": "画像の出典", "en": "Image credits"})}</h2>
@@ -579,9 +579,9 @@ def main():
   <p>{L({"ja": "参加者一覧は、登録フォームの回答からGoogle Apps Scriptを通して自動で表示されます。一覧を開いたとき、お使いのブラウザがGoogleのサーバーに接続します。", "en": "The participant list is generated automatically from the registration form through Google Apps Script. When the list loads, your browser connects to Google's servers."})}</p>
   <p>{L({"ja": "このサイトはアクセス解析やCookieを使いません。", "en": "This site uses no analytics and no cookies."})}</p>
   <p>{L({"ja": "連絡先", "en": "Contact"})}: <a href="mailto:{e(ev["contact"]["email"])}">{e(ev["contact"]["email"])}</a></p>
-  <p><a href="../">{L({"ja": "トップへ戻る", "en": "Back to the top page"})}</a></p>
+  <p><a href="../index.html">{L({"ja": "トップへ戻る", "en": "Back to the top page"})}</a></p>
 </section>''' + "</main>")
-    privacy_body = privacy_body.replace('<a class="brand" href="../#top"', '<a class="brand" href="../"')
+    privacy_body = privacy_body.replace('<a class="brand" href="../#top"', '<a class="brand" href="../index.html"')
     (ROOT / "privacy").mkdir(exist_ok=True)
     (ROOT / "privacy" / "index.html").write_text(
         page(privacy_body, "個人情報の取り扱い|FRB研究会 2027", "Privacy | FRB Workshop 2027",
