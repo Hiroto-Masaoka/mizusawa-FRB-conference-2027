@@ -47,8 +47,13 @@ function createRegistrationForm() {
     .setChoiceValues(['現地(水沢) / In person', 'オンライン / Online'])
     .setRequired(true);
 
+  form.addMultipleChoiceItem().setTitle('発表の希望 / Presentation')
+    .setHelpText('口頭発表は1/20まで、ポスター発表は2/10までにお申し込みください。学生の口頭発表も歓迎しますが、調整のうえポスターをお願いする場合があります。 / Oral by Jan 20, poster by Feb 10. Student talks are welcome; we may ask for a poster depending on the schedule.')
+    .setChoiceValues(['口頭発表 / Oral', 'ポスター発表 / Poster', '口頭・ポスターどちらでも / Either', '発表しない / No presentation'])
+    .setRequired(true);
+
   form.addTextItem().setTitle('講演タイトル / Talk title')
-    .setHelpText('講演を希望する方のみ。希望しない場合は空欄のまま / Only if you wish to give a talk. Leave blank otherwise.');
+    .setHelpText('発表する方のみ / Only if you will present.');
   form.addParagraphTextItem().setTitle('Abstract')
     .setHelpText('講演を希望する方のみ / Only if you wish to give a talk.');
 

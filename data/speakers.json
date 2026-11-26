@@ -1,5 +1,5 @@
 {
-  "_note": "招待講演者(2026-11-21の招待講演者向けメールで確定)。talk は「講演テーマ」で、正式な講演題目ではない。題目が決まったら talk を更新する。写真は本人許諾後に photo / photoCredit を追加。",
+  "_note": "talk は本人から受け取った題目だけを入れる(入れると「講演題目」として表示)。talkDraft は主催者側のメモで、サイトには出ない。",
   "speakers": [
     {
       "name": "本間希樹",
@@ -8,14 +8,14 @@
         "en": "NAOJ"
       },
       "field": {
-        "ja": "電波天文学",
-        "en": "Radio astronomy"
+        "ja": "低周波電波天文学",
+        "en": "Low-frequency radio astronomy"
       },
-      "talk": {
+      "url": "https://researchmap.jp/read0063265",
+      "talkDraft": {
         "ja": "日本の低周波電波天文学の展望",
         "en": "Prospects for low-frequency radio astronomy in Japan"
-      },
-      "url": "https://researchmap.jp/read0063265"
+      }
     },
     {
       "name": "赤堀拓也",
@@ -24,14 +24,14 @@
         "en": "NAOJ"
       },
       "field": {
-        "ja": "電波天文学",
-        "en": "Radio astronomy"
+        "ja": "電波天文学(SKA)",
+        "en": "Radio astronomy (SKA)"
       },
-      "talk": {
+      "url": "https://researchmap.jp/akataku",
+      "talkDraft": {
         "ja": "SKA",
         "en": "SKA"
-      },
-      "url": "https://researchmap.jp/akataku"
+      }
     },
     {
       "name": "小林秀行",
@@ -40,10 +40,11 @@
         "en": "NARIT"
       },
       "field": {
-        "ja": "電波天文学",
-        "en": "Radio astronomy"
+        "ja": "低周波VLBIネットワーク",
+        "en": "Low-frequency VLBI networks"
       },
-      "talk": {
+      "url": "https://researchmap.jp/Kobayashi_Hideyuki",
+      "talkDraft": {
         "ja": "低周波VLBIネットワーク",
         "en": "Low-frequency VLBI network"
       }
@@ -55,14 +56,14 @@
         "en": "Tohoku University"
       },
       "field": {
-        "ja": "電波天文学",
-        "en": "Radio astronomy"
+        "ja": "低周波電波天文学(飯舘電波望遠鏡)",
+        "en": "Low-frequency radio astronomy (Iitate radio telescope)"
       },
-      "talk": {
+      "url": "https://researchmap.jp/tsuchiya_f?lang=ja",
+      "talkDraft": {
         "ja": "飯舘電波望遠鏡を用いた低周波電波天文学",
         "en": "Low-frequency radio astronomy with the Iitate radio telescope"
-      },
-      "url": "https://researchmap.jp/tsuchiya_f?lang=ja"
+      }
     },
     {
       "name": "岩井一正",
@@ -71,14 +72,14 @@
         "en": "Nagoya University"
       },
       "field": {
-        "ja": "電波天文学",
-        "en": "Radio astronomy"
+        "ja": "低周波電波天文学(ISEE)",
+        "en": "Low-frequency radio astronomy (ISEE)"
       },
-      "talk": {
+      "url": "https://www.isee.nagoya-u.ac.jp/~k.iwai/",
+      "talkDraft": {
         "ja": "ISEEを用いた低周波電波天文学",
         "en": "Low-frequency radio astronomy with ISEE"
-      },
-      "url": "https://www.isee.nagoya-u.ac.jp/~k.iwai/"
+      }
     },
     {
       "name": "高橋慶太郎",
@@ -100,9 +101,9 @@
       },
       "field": {
         "ja": "FRB・パルサーの電波理論",
-        "en": "Theory of FRB and pulsar radio emission"
+        "en": "Radio theory of FRBs and pulsars"
       },
-      "url": "https://nrid.nii.ac.jp/ja/nrid/1000010639107/"
+      "url": "https://researchmap.jp/kisaka"
     },
     {
       "name": "榎戸輝揚",
@@ -111,14 +112,14 @@
         "en": "Kyoto University"
       },
       "field": {
-        "ja": "X線天文学",
-        "en": "X-ray astronomy"
+        "ja": "X線天文学(電波・X線の連携観測)",
+        "en": "X-ray astronomy (joint radio/X-ray observations)"
       },
-      "talk": {
+      "url": "https://researchmap.jp/teruaki_enoto",
+      "talkDraft": {
         "ja": "電波・X線コラボ観測",
         "en": "Joint radio and X-ray observations"
-      },
-      "url": "https://researchmap.jp/teruaki_enoto"
+      }
     }
   ]
 }

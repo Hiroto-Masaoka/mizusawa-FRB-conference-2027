@@ -197,7 +197,8 @@ def about():
   <div class="about-grid">
     <div class="about-lead">
       <h2 id="about-h" class="lead">{L({"ja": "観測と理論を、同じ机に。", "en": "Observation and theory, at the same table."})}</h2>
-      <p>{L({"ja": "FRBは、遠い宇宙から突然届く、ミリ秒の明るい電波パルスです。いつどこで起こるかわからないため、サーベイ望遠鏡で見つけ、大きな望遠鏡で追観測することが欠かせません。台湾とNAOJなどが進めるBURSTTは、北天のほぼ全域を見渡すFRBサーベイ装置で、国内の電波望遠鏡と組み合わせる新しい機会をもたらします。", "en": "A fast radio burst is a millisecond-long, very bright radio pulse that arrives suddenly from the distant universe. Because no one knows when or where one will occur, it must be found by a survey telescope and then followed up by larger telescopes. BURSTT, led by teams in Taiwan, NAOJ and elsewhere, is an FRB survey instrument covering nearly the whole northern sky, and it opens a new opportunity to combine with radio telescopes in Japan."})}</p>
+      <p>{L({"ja": "FRBは、遠い宇宙から突然届く、ミリ秒の明るい電波パルスです。いつどこで起こるかわからないため、サーベイ望遠鏡で見つけ、大きな望遠鏡で追観測することが欠かせません。台湾とNAOJなどが進めるBURSTTは、北天のほぼ全域を見渡すFRBサーベイ装置で、国内の電波望遠鏡と連携した新たな観測機会を創出します。", "en": "A fast radio burst is a millisecond-long, very bright radio pulse that arrives suddenly from the distant universe. Because no one knows when or where one will occur, it must be found by a survey telescope and then followed up by larger telescopes. BURSTT, led by teams in Taiwan, NAOJ and elsewhere, is an FRB survey instrument covering nearly the whole northern sky, and it creates new observing opportunities in cooperation with radio telescopes in Japan."})}</p>
+      <p class="muted lang-note">{L({"ja": "使用言語:日本語(このサイトは英語も併記しています)", "en": "Language of the workshop: Japanese (this site also provides English)"})}</p>
       <p>{L({"ja": "この研究会は、観測と理論の両方を主題にした、国内では前例の少ない集まりです。学生や若手の発表を歓迎し、議論の時間を各セッションの終わりにしっかり取ります。", "en": "This workshop puts observation and theory side by side, which has rarely been done in Japan. Students and early-career researchers are warmly invited to present, and every session ends with ample time for discussion."})}</p>
     </div>
     <aside class="about-aside">
@@ -211,7 +212,7 @@ def about():
   </div>
   <h3 class="sub">{L({"ja": "4つのテーマ", "en": "Four themes"})}</h3>
   <ul class="themes">{themes}</ul>
-  <h3 class="sub">{L({"ja": "議論したいこと", "en": "What we will discuss"})}</h3>
+  <h3 class="sub">{L({"ja": "主な議題", "en": "Main topics"})}</h3>
   <ul class="topics">{disc}</ul>
 </section>'''
 
@@ -328,7 +329,7 @@ def speakers_section():
         if s.get("field"):
             detail += f'<p class="sp-field">{L(s["field"])}</p>'
         if s.get("talk"):
-            detail += (f'<p class="sp-talk"><span class="sp-talk-l">{L({"ja": "講演テーマ", "en": "Talk theme"})}</span> {L(s["talk"])}</p>')
+            detail += (f'<p class="sp-talk"><span class="sp-talk-l">{L({"ja": "講演題目", "en": "Talk title"})}</span> {L(s["talk"])}</p>')
         else:
             detail += f'<p class="sp-tba">{L({"ja": "講演題目は確定次第掲載", "en": "Talk title to follow"})}</p>'
         if s.get("url"):
@@ -339,7 +340,7 @@ def speakers_section():
 <section class="sec speakers" id="speakers" aria-labelledby="speakers-h">
   {room(4, "招待講演者", "Invited speakers")}
   <h2 id="speakers-h" class="lead">{L({"ja": "招待講演者", "en": "Invited speakers"})}</h2>
-  <p class="note">{L({"ja": "お引き受けいただいた8名です(敬称略)。講演テーマは仮のもので、題目は決まり次第掲載します。", "en": "The eight researchers who have agreed to speak. Talk themes are provisional; titles will be posted when set."})}</p>
+  <p class="note">{L({"ja": "お引き受けいただいた8名です(敬称略)。", "en": "The eight researchers who have agreed to speak."})}</p>
   <ul class="sp-grid">{"".join(cards)}</ul>
 </section>'''
 

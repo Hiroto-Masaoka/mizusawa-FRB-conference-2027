@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-11-26",
+      "text": {
+        "ja": "使用言語、Zoomの注記、招待講演者の分野表示を更新しました。",
+        "en": "Updated the language note, the Zoom note and the speakers' fields."
+      }
+    },
+    {
       "date": "2026-11-22",
       "text": {
         "ja": "締切、懇親会(1日目18:30–20:30)、Zoomでのオンライン参加を掲載しました。",
