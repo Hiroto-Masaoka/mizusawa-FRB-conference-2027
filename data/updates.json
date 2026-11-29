@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-11-30",
+      "text": {
+        "ja": "最新の研究に、国内のFRB・パルサー関連の論文を追加しました。",
+        "en": "Added papers on FRBs and pulsars from Japan to Latest Research."
+      }
+    },
+    {
       "date": "2026-11-26",
       "text": {
         "ja": "使用言語、Zoomの注記、招待講演者の分野表示を更新しました。",

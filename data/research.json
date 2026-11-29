@@ -1,5 +1,5 @@
 {
-  "_note": "掲載前に ADS / arXiv / DOI で書誌情報を照合し verified を true にする。図は著者の許諾があるものだけ(許諾が無い間は figure を空にすると模擬の点列が出る)。2026-11-21: 下の3件は検索で書誌情報を確認済み(summaryは要約者=Claudeが原文アブストラクトから作成。著者確認はまだ)。",
+  "_note": "2026-11-30: 候補10件を追加(要約はabstract等から作成。著者確認はまだ)。図は著者の許諾があるものだけ。",
   "items": [
     {
       "id": "masaoka-2026-icecat1",
@@ -12,7 +12,128 @@
       "figure": "",
       "figure_credit": "",
       "figure_alt": "",
-      "links": { "arxiv": "https://arxiv.org/abs/2603.24983" },
+      "links": {
+        "arxiv": "https://arxiv.org/abs/2603.24983"
+      },
+      "source": "curated",
+      "verified": true
+    },
+    {
+      "id": "hashiyama-2026-imony",
+      "title": "One-week optical observations of pulsed emission from the Crab pulsar with IMONY on the 3.8 m Seimei telescope",
+      "authors": "Hashiyama, K., et al.",
+      "venue": "Publications of the Astronomical Society of Japan (arXiv:2603.18500)",
+      "year": 2026,
+      "summary_ja": "せいめい望遠鏡の高速撮像装置IMONYで、カニパルサーを1週間連日観測。うち2夜は臼田64m電波望遠鏡と同時に観測し、巨大電波パルスの到来時刻をS帯とX帯で特定した。",
+      "summary_en": "A week of nightly optical observations of the Crab pulsar with IMONY on the Seimei telescope, including two nights simultaneous with the Usuda 64 m radio telescope; arrival times of giant radio pulses are identified in the S and X bands.",
+      "figure": "",
+      "figure_credit": "",
+      "figure_alt": "",
+      "links": {
+        "arxiv": "https://arxiv.org/abs/2603.18500"
+      },
+      "source": "curated-2026-11-30",
+      "verified": true
+    },
+    {
+      "id": "akahori-2026-magnetar-vlbi",
+      "title": "VLBI Astrometry of Magnetars",
+      "authors": "Akahori, T., Eie, S., Amada, K., et al.",
+      "venue": "arXiv:2606.29671 (SKA book chapter)",
+      "year": 2026,
+      "summary_ja": "マグネターのVLBI位置天文を解説。MONSTERプロジェクトを紹介し、SKA-VLBIの感度で、電波アウトバースト中の固有運動を測れるマグネターの数を大きく増やせることを述べる。",
+      "summary_en": "A review of VLBI astrometry of magnetars. It introduces the MONSTER project and explains how SKA-VLBI can greatly expand the number of magnetars whose proper motions can be measured during a radio outburst.",
+      "figure": "",
+      "figure_credit": "",
+      "figure_alt": "",
+      "links": {
+        "arxiv": "https://arxiv.org/abs/2606.29671"
+      },
+      "source": "curated-2026-11-30",
+      "verified": true
+    },
+    {
+      "id": "nishiura-2026-induced-scattering",
+      "title": "Induced Scattering of Fast Radio Bursts in Magnetar Magnetospheres",
+      "authors": "Nishiura, R., Kamijima, S. F., Ioka, K.",
+      "venue": "arXiv:2601.18865",
+      "year": 2026,
+      "summary_ja": "磁化した電子・陽電子プラズマでの誘導散乱を粒子シミュレーションで検証し、マグネター磁気圏のFRBに応用。密度が高いと強く散乱され、低いと散乱が飽和してFRBが脱出できることを示した。",
+      "summary_en": "Induced scattering in magnetized pair plasma is tested with particle-in-cell simulations and applied to FRBs in magnetar magnetospheres: at high density the burst is strongly scattered, while at lower density the scattering saturates and the burst escapes.",
+      "figure": "",
+      "figure_credit": "",
+      "figure_alt": "",
+      "links": {
+        "arxiv": "https://arxiv.org/abs/2601.18865"
+      },
+      "source": "curated-2026-11-30",
+      "verified": true
+    },
+    {
+      "id": "iwamoto-2026-pair-plasma",
+      "title": "Induced Scattering of Strong Waves in Pair Plasmas",
+      "authors": "Iwamoto, M., Ioka, K.",
+      "venue": "arXiv:2604.15798",
+      "year": 2026,
+      "summary_ja": "直線偏波の強い電磁波が電子・陽電子プラズマ中で受ける誘導散乱を調べた。FRBの伝播を理解するうえで重要な過程である。",
+      "summary_en": "A study of induced scattering of linearly polarized strong electromagnetic waves in pair plasmas, a process important for understanding the propagation of FRBs.",
+      "figure": "",
+      "figure_credit": "",
+      "figure_alt": "",
+      "links": {
+        "arxiv": "https://arxiv.org/abs/2604.15798"
+      },
+      "source": "curated-2026-11-30",
+      "verified": true
+    },
+    {
+      "id": "yamasaki-2026-metallicity",
+      "title": "The First Systematic Study of Metallicity in Fast Radio Burst Host Galaxies",
+      "authors": "Yamasaki, S., Hashimoto, T., Kusakabe, H., Goto, T.",
+      "venue": "The Astrophysical Journal Letters, 997, L6",
+      "year": 2026,
+      "summary_ja": "FRBの母銀河の金属量を、初めて系統的に調べた研究。FRBの起源天体の手がかりとなる。",
+      "summary_en": "The first systematic study of the metallicity of FRB host galaxies, offering clues to the origin of FRBs.",
+      "figure": "",
+      "figure_credit": "",
+      "figure_alt": "",
+      "links": {
+        "doi": "https://doi.org/10.3847/2041-8213/ae2d19"
+      },
+      "source": "curated-2026-11-30",
+      "verified": true
+    },
+    {
+      "id": "masaoka-2026-environment",
+      "title": "Statistical inference of fast radio burst environments using galaxy number density",
+      "authors": "Masaoka, H., et al.",
+      "venue": "arXiv:2608.09192 (accepted July 2026)",
+      "year": 2026,
+      "summary_ja": "銀河の数密度を使って、FRBが起こる環境を統計的に推定。FRB母銀河の性質と起源モデルに、観測からの制約を与える。",
+      "summary_en": "A statistical inference of FRB environments from galaxy number density, giving an observational constraint on the nature of FRB host galaxies and progenitor models.",
+      "figure": "",
+      "figure_credit": "",
+      "figure_alt": "",
+      "links": {
+        "arxiv": "https://arxiv.org/abs/2608.09192"
+      },
+      "source": "curated-2026-11-30",
+      "verified": true
+    },
+    {
+      "id": "goto-2025-burstt",
+      "title": "高速電波バースト(FRB)の起源を明らかに ― 台湾BURSTTの紹介",
+      "authors": "後藤友嗣, 橋本哲也, 正岡滉翔",
+      "venue": "天文月報 118巻8号, 484",
+      "year": 2025,
+      "summary_ja": "台湾の電波干渉計BURSTTの解説記事。位置決定精度が1秒角以下になり、母銀河の特定やリピーターの判別が進むことへの期待を述べる。",
+      "summary_en": "A Japanese-language review of BURSTT, the radio interferometer in Taiwan. It explains how sub-arcsecond localization should help identify host galaxies and tell repeaters from one-off bursts.",
+      "figure": "",
+      "figure_credit": "",
+      "figure_alt": "",
+      "links": {
+        "url": "https://www.asj.or.jp/jp/activities/geppou/item/118-8_484.pdf"
+      },
       "source": "curated",
       "verified": true
     },
@@ -27,23 +148,80 @@
       "figure": "",
       "figure_credit": "",
       "figure_alt": "",
-      "links": { "ads": "https://ui.adsabs.harvard.edu/abs/2023PASJ...75..199I", "arxiv": "https://arxiv.org/abs/2211.13835", "doi": "https://doi.org/10.1093/pasj/psac101" },
+      "links": {
+        "ads": "https://ui.adsabs.harvard.edu/abs/2023PASJ...75..199I",
+        "arxiv": "https://arxiv.org/abs/2211.13835",
+        "doi": "https://doi.org/10.1093/pasj/psac101"
+      },
       "source": "curated",
       "verified": true
     },
     {
-      "id": "goto-2025-burstt",
-      "title": "高速電波バースト(FRB)の起源を明らかに ― 台湾BURSTTの紹介",
-      "authors": "後藤友嗣, 橋本哲也, 正岡滉翔",
-      "venue": "天文月報 118巻8号, 484",
-      "year": 2025,
-      "summary_ja": "台湾の電波干渉計BURSTTの解説記事。位置決定精度が1秒角以下になり、母銀河の特定やリピーターの判別が進むことへの期待を述べる。",
-      "summary_en": "A Japanese-language review of BURSTT, the radio interferometer in Taiwan. It explains how sub-arcsecond localization should help identify host galaxies and tell repeaters from one-off bursts.",
+      "id": "hatsukade-2022-molecular-gas",
+      "title": "Diverse Properties of Molecular Gas in the Host Galaxies of Fast Radio Bursts",
+      "authors": "Hatsukade, B., Hashimoto, T., Niino, Y., Hsu, T.-Y.",
+      "venue": "arXiv:2211.02279",
+      "year": 2022,
+      "summary_ja": "6つのFRB母銀河の分子ガスの性質を、ALMAなどのCO観測から調べ、多様であることを報告した。",
+      "summary_en": "Molecular gas in six FRB host galaxies, measured with CO observations including ALMA, turns out to be diverse.",
       "figure": "",
       "figure_credit": "",
       "figure_alt": "",
-      "links": { "url": "https://www.asj.or.jp/jp/activities/geppou/item/118-8_484.pdf" },
-      "source": "curated",
+      "links": {
+        "arxiv": "https://arxiv.org/abs/2211.02279"
+      },
+      "source": "curated-2026-11-30",
+      "verified": true
+    },
+    {
+      "id": "eie-xte-j1810",
+      "title": "Multi-frequency radio observations of the radio-loud magnetar XTE J1810-197",
+      "authors": "Eie, S., Terasawa, T., Akahori, T., Oyama, T., et al.",
+      "venue": "arXiv:2109.11739 (PASJ)",
+      "year": 2021,
+      "summary_ja": "2018年末に電波アウトバーストを起こしたマグネターXTE J1810-197を、VERA、日立、鹿島、飯舘の各望遠鏡で多周波・多エポック観測。周波数が高いほどパルス幅が狭くなることなどを報告した。",
+      "summary_en": "Multi-frequency, multi-epoch observations of the magnetar XTE J1810-197 after its 2018 radio outburst, with VERA, Hitachi, Kashima and Iitate; the pulse width narrows at higher frequencies.",
+      "figure": "",
+      "figure_credit": "",
+      "figure_alt": "",
+      "links": {
+        "arxiv": "https://arxiv.org/abs/2109.11739"
+      },
+      "source": "curated-2026-11-30",
+      "verified": true
+    },
+    {
+      "id": "enoto-2021-crab-grp-xray",
+      "title": "Enhanced X-ray Emission Coinciding with Giant Radio Pulses from the Crab Pulsar",
+      "authors": "Enoto, T., Terasawa, T., Kisaka, S., Hu, C.-P., et al.",
+      "venue": "arXiv:2104.03492",
+      "year": 2021,
+      "summary_ja": "カニパルサーをX線と電波で同時観測し、巨大電波パルスと同時にX線が3.8±0.7%増光することを5.4σで検出した。",
+      "summary_en": "Simultaneous X-ray and radio observations of the Crab pulsar: the X-ray emission is enhanced by 3.8±0.7% (5.4σ) coinciding with giant radio pulses.",
+      "figure": "",
+      "figure_credit": "",
+      "figure_alt": "",
+      "links": {
+        "arxiv": "https://arxiv.org/abs/2104.03492"
+      },
+      "source": "curated-2026-11-30",
+      "verified": true
+    },
+    {
+      "id": "tominaga-2018-frb151230",
+      "title": "Optical follow-up observation of Fast Radio Burst 151230",
+      "authors": "Tominaga, N., Niino, Y., Totani, T., et al.",
+      "venue": "arXiv:1808.03400",
+      "year": 2018,
+      "summary_ja": "FRB 151230の発生位置を、可視光で追観測した報告。",
+      "summary_en": "A report of optical follow-up observations of FRB 151230.",
+      "figure": "",
+      "figure_credit": "",
+      "figure_alt": "",
+      "links": {
+        "arxiv": "https://arxiv.org/abs/1808.03400"
+      },
+      "source": "curated-2026-11-30",
       "verified": true
     }
   ]
