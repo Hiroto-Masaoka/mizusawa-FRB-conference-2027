@@ -276,7 +276,7 @@ def program_section():
         tabs.append(
             f'<button type="button" role="tab" id="tab-{did}" aria-controls="panel-{did}" '
             f'aria-selected="{"true" if di == 0 else "false"}" tabindex="{0 if di == 0 else -1}">{e(day["label"])} <span class="tab-date">{L(day["date"])}</span></button>')
-        t0, t1 = 9 * 60, 18 * 60
+        t0, t1 = 9 * 60, 21 * 60  # 全日で同じ軸(9:00–21:00)。懇親会まで収まる
         bar = "".join(
             f'<span class="blk blk-{s["kind"]}" style="left:{(mins(s["start"]) - t0) / (t1 - t0) * 100:.2f}%;'
             f'width:{(mins(s["end"]) - mins(s["start"])) / (t1 - t0) * 100:.2f}%"></span>'
@@ -294,7 +294,7 @@ def program_section():
                 f'<p class="s-kind">{L(KIND_LABEL[s["kind"]])}</p>{about_txt}{speaker_note}</div></li>')
         panels.append(
             f'<div role="tabpanel" id="panel-{did}" aria-labelledby="tab-{did}" class="panel">'
-            f'<div class="overview" aria-hidden="true"><span class="ov-axis">9:00</span>{bar}<span class="ov-axis ov-end">18:00</span></div>'
+            f'<div class="overview" aria-hidden="true"><span class="ov-axis">9:00</span>{bar}<span class="ov-axis ov-end">21:00</span></div>'
             f'<ol class="sessions">{"".join(rows)}</ol></div>')
     legend = "".join(
         f'<li><span class="sw sw-{k}"></span>{L(KIND_LABEL[k])}</li>' for k in ("obs", "theory", "poster", "excursion", "break"))
@@ -480,7 +480,7 @@ def guide_section():
     </article>
     <article id="food" class="g-card g-wide">
       <h3>{L({"ja": "おすすめの食事", "en": "Where to eat"})}</h3>
-      <p class="muted">{L({"ja": "世話人が選んだ9軒のうち、確認できた店を掲載しています。", "en": "Places chosen by the organizers, listed once checked."})}</p>
+      <p class="muted">{L({"ja": "世話人が選んだ9軒です。", "en": "Nine places chosen by the organizers."})}</p>
       <ul class="places">{food_rows()}</ul>
       <p class="muted g-src">{L({"ja": "定休日はGoogleマップの通常営業時間に基づく目安です。臨時休業や時間の変更があるため、お出かけ前にご確認ください。", "en": "Closed days are based on the regular hours shown on Google Maps and may change. Please check before you go."})}</p>
     </article>
@@ -544,6 +544,7 @@ def page(body, title_ja, title_en, desc_ja, desc_en, prefix="", extra_cls=""):
 <html lang="ja" data-lang="ja">
 <head>
 <meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230a1633%27/%3E%3Cg fill=%27%2300a8c6%27%3E%3Ccircle cx=%277%27 cy=%277%27 r=%272.4%27/%3E%3Ccircle cx=%2713%27 cy=%2716%27 r=%272.2%27/%3E%3Ccircle cx=%2720%27 cy=%2722%27 r=%272%27/%3E%3Ccircle cx=%2726%27 cy=%2726%27 r=%271.8%27/%3E%3C/g%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title_ja)}</title>
 <meta name="description" content="{e(desc_ja)}" data-ja="{e(desc_ja)}" data-en="{e(desc_en)}">
