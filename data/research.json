@@ -104,23 +104,6 @@
       "verified": true
     },
     {
-      "id": "masaoka-2026-environment",
-      "title": "Statistical inference of fast radio burst environments using galaxy number density",
-      "authors": "Masaoka, H., et al.",
-      "venue": "arXiv:2608.09192 (accepted July 2026)",
-      "year": 2026,
-      "summary_ja": "銀河の数密度を使って、FRBが起こる環境を統計的に推定。FRB母銀河の性質と起源モデルに、観測からの制約を与える。",
-      "summary_en": "A statistical inference of FRB environments from galaxy number density, giving an observational constraint on the nature of FRB host galaxies and progenitor models.",
-      "figure": "",
-      "figure_credit": "",
-      "figure_alt": "",
-      "links": {
-        "arxiv": "https://arxiv.org/abs/2608.09192"
-      },
-      "source": "curated-2026-11-30",
-      "verified": true
-    },
-    {
       "id": "goto-2025-burstt",
       "title": "高速電波バースト(FRB)の起源を明らかに ― 台湾BURSTTの紹介",
       "authors": "後藤友嗣, 橋本哲也, 正岡滉翔",
