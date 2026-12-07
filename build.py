@@ -303,7 +303,6 @@ def program_section():
   {room(3, "プログラム", "Program")}
   <div class="program-head">
     <h2 id="program-h" class="lead">{L({"ja": "3日間の流れ", "en": "Three days"})}</h2>
-    <p class="stamp stamp-draft">{L({"ja": "案", "en": "Draft"})}</p>
   </div>
   <p class="note">{L({"ja": "時間とセッションの主題は現時点の案です。講演者と題目は確定したものから載せます。", "en": "Times and session themes are a draft. Speakers and titles are added as they are confirmed."})}</p>
   <div class="tabs" role="tablist" aria-label="Days">{"".join(tabs)}</div>
@@ -488,6 +487,12 @@ def guide_section():
       <h3>{L({"ja": "エクスカーション", "en": "Excursion"})}</h3>
       <p>{L({"ja": "2日目の午後(約3時間)に、水沢VLBI観測所の見学とアンテナ見学を予定しています。", "en": "On the afternoon of Day 2 (about 3 hours): a tour of Mizusawa VLBI Observatory and its antennas."})}</p>
       <p class="muted">{L({"ja": "木村ひさし記念館の見学は調整中です。", "en": "A visit to the Kimura Hisashi Memorial Museum is being arranged."})}</p>
+    </article>
+    <article id="leisure" class="g-card">
+      <h3>{L({"ja": "周辺のレジャー", "en": "Nearby leisure"})}</h3>
+      <p><a href="https://www.getokogen.com/winter/" rel="noopener" target="_blank">{L({"ja": "夏油高原スキー場(岩手県北上市)", "en": "Getokogen Ski Resort (Kitakami, Iwate)"})}</a></p>
+      <p>{L({"ja": "豪雪とパウダースノーで知られ、ツリーランエリアや夏油高原温泉もあります。", "en": "Known for heavy snowfall and powder snow, with a tree-run area and the Getokogen hot spring."})}</p>
+      <p class="muted">{L({"ja": "営業状況は変わるため、公式サイトで最新の情報をご確認ください。", "en": "Operating status changes, so please check the official site for the latest information."})}</p>
     </article>
   </div>
 </section>'''
