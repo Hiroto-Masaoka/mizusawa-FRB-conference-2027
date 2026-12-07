@@ -54,7 +54,7 @@ function createRegistrationForm() {
     .setRequired(true);
 
   form.addTextItem().setTitle('講演タイトル / Talk title')
-    .setHelpText('発表する方のみ。氏名・所属とともに、ウェブサイトに掲載します。 / Only if you will present. It will be published on the website with your name and affiliation.');
+    .setHelpText('発表する方のみ / Only if you will present.');
   form.addParagraphTextItem().setTitle('Abstract')
     .setHelpText('講演を希望する方のみ / Only if you wish to give a talk.');
 
