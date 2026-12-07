@@ -119,6 +119,9 @@ def header():
 
 
 # ---------- hero ----------
+SITE_URL = "https://hiroto-masaoka.github.io/mizusawa-FRB-conference-2027/"
+
+
 def hero():
     if ev.get("heroPhoto"):
         p = ev["heroPhoto"]
@@ -545,6 +548,7 @@ def footer():
 
 # ---------- page ----------
 def page(body, title_ja, title_en, desc_ja, desc_en, prefix="", extra_cls=""):
+    page_url = SITE_URL if not prefix else SITE_URL + "privacy/"
     return f'''<!doctype html>
 <html lang="ja" data-lang="ja">
 <head>
@@ -556,6 +560,13 @@ def page(body, title_ja, title_en, desc_ja, desc_en, prefix="", extra_cls=""):
 <meta property="og:title" content="{e(title_ja)}">
 <meta property="og:description" content="{e(desc_ja)}">
 <meta property="og:type" content="website">
+<meta property="og:url" content="{page_url}">
+<meta property="og:image" content="{SITE_URL}assets/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{e(title_ja)}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="{page_url}">
 <meta name="theme-color" content="#0a1633">
 <link rel="stylesheet" href="{prefix}assets/style.css">
 <script>document.documentElement.classList.add("js");try{{var q=new URLSearchParams(location.search).get("lang")||localStorage.getItem("lang");if(q==="en"){{document.documentElement.dataset.lang="en";document.documentElement.lang="en";}}}}catch(e){{}}</script>
