@@ -467,7 +467,7 @@ def guide_section():
       <p>{L(ev["venue"])}</p>
       <p class="muted">{L(ev["venueNote"])}</p>
       <p><a href="{e(ev["mapUrl"])}" rel="noopener" target="_blank">{L({"ja": "Googleマップで開く(新しいタブ)", "en": "Open in Google Maps (new tab)"})}</a></p>
-      <p class="muted">{L({"ja": "宿泊施設から観測所へは、徒歩またはタクシーをお勧めします。バスは運行本数が限られています。", "en": "From your hotel to the observatory, we recommend walking or taking a taxi. Buses run infrequently."})}</p>
+      <p class="muted">{L({"ja": "水沢駅から観測所へは、徒歩(20分程度)またはタクシーをお勧めします。バスは運行本数が限られています。", "en": "From Mizusawa Station to the observatory, we recommend walking (about 20 minutes) or taking a taxi. Buses run infrequently."})}</p>
     </article>
     <article id="stay" class="g-card g-wide">
       <h3>{L({"ja": "宿泊", "en": "Accommodation"})}</h3>

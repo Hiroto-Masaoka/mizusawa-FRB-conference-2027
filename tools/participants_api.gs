@@ -59,7 +59,8 @@ function doGet(e) {
       if (!(presenting(r) || (cOk >= 0 && agreed(rows[r][cOk])))) continue;
       var name = String(rows[r][cName]).replace(/\s+/g, ' ').trim().slice(0, 80);
       var aff = String(rows[r][cAff]).replace(/\s+/g, ' ').trim().slice(0, 120);
-      var title = cTitle >= 0 ? String(rows[r][cTitle]).replace(/\s+/g, ' ').trim().slice(0, 200) : '';
+      // 講演タイトルは発表者だけ。発表しない人のタイトル欄は、入力があっても載せない
+      var title = (cTitle >= 0 && presenting(r)) ? String(rows[r][cTitle]).replace(/\s+/g, ' ').trim().slice(0, 200) : '';
       if (!name || seen[name + '|' + aff]) continue;
       seen[name + '|' + aff] = true;
       list.push({ name: name, affiliation: aff, title: title });
