@@ -1,5 +1,5 @@
 {
-  "_note": "時間枠とセッション主題は申請書の案を、2026-11-22に「1日目は昼開始・3日目は昼終了・ポスター・エクスカーション約3時間」の方針で組み直した暫定案。講演者・題目は承諾確認後に追加する。学生の氏名などは載せない。",
+  "_note": "mode が outline なら日ごとの主題だけを表示する。講演者が決まったら mode を detailed に変えると、days の時間割(従来のスタイル)が表示される。時間割は git タグ program-timetable-v1 にも保存してある。",
   "days": [
     {
       "label": "Day 1",
@@ -147,8 +147,8 @@
             "en": "Excursion"
           },
           "about": {
-            "ja": "水沢VLBI観測所の見学とアンテナ見学(約3時間、調整可)。木村ひさし記念館の見学は調整中です。",
-            "en": "A tour of Mizusawa VLBI Observatory and its antennas (about 3 hours, adjustable). A visit to the Kimura Hisashi Memorial Museum is being arranged."
+            "ja": "水沢VLBI観測所の見学とアンテナ見学(約3時間、調整可)。",
+            "en": "A tour of Mizusawa VLBI Observatory and its antennas (about 3 hours, adjustable)."
           }
         }
       ],
@@ -170,8 +170,8 @@
             "en": "FRBs, galaxy astronomy and cosmology"
           },
           "about": {
-            "ja": "ALMA、すばる望遠鏡などとの連携を議論します。",
-            "en": "Collaboration with facilities such as ALMA and Subaru."
+            "ja": "分野を越えた幅広いテーマを議論します。",
+            "en": "A wide range of topics across fields."
           }
         },
         {
@@ -192,11 +192,42 @@
     }
   ],
   "reception": {
-    "ja": "懇親会は1日目の18:30から20:30まで、鬼剣舞水沢店で行います。費用は未定です。",
-    "en": "The reception is on Day 1, 18:30–20:30, at Onikenbai Mizusawa. The fee is to be announced."
+    "ja": "懇親会は1日目の18:30から20:30まで、鬼剣舞水沢店で行います。費用は3000-4000円程度です。",
+    "en": "The reception is on Day 1, 18:30–20:30, at Onikenbai Mizusawa. The fee is about JPY 3,000–4,000."
   },
   "posterNote": {
     "ja": "1日目は正午ごろに始まり、3日目は正午ごろに終わるため、東京からの参加でも前泊・後泊は不要です。",
     "en": "The workshop starts around noon on Day 1 and ends around noon on Day 3, so participants from Tokyo do not need to stay an extra night before or after."
-  }
+  },
+  "mode": "outline",
+  "outline": [
+    {
+      "ja": [
+        "正午ごろに始まります。午後は観測の現状を議論します(BURSTT、日本のFRB観測、FRBの多波長観測)。",
+        "夕方にポスター発表、18:30–20:30に懇親会(鬼剣舞水沢店)があります。"
+      ],
+      "en": [
+        "The workshop starts around noon. The afternoon covers the current state of observations (BURSTT, FRB observations in Japan, and multiwavelength observations of FRBs).",
+        "A poster session follows in the evening, and the reception is held from 18:30 to 20:30 (Onikenbai Mizusawa)."
+      ]
+    },
+    {
+      "ja": [
+        "午前は、コンパクト天体の観測と、FRB・コンパクト天体の理論を議論します。",
+        "午後は、水沢VLBI観測所の見学とアンテナ見学(エクスカーション、約3時間、調整可)です。"
+      ],
+      "en": [
+        "The morning covers observations of compact objects and theories of FRBs and compact objects.",
+        "The afternoon is an excursion: a tour of Mizusawa VLBI Observatory and its antennas (about 3 hours, adjustable)."
+      ]
+    },
+    {
+      "ja": [
+        "FRBと銀河天文学・宇宙論をはじめ、分野を越えた幅広いテーマを議論し、正午ごろに閉会します。"
+      ],
+      "en": [
+        "We discuss a wide range of topics, including FRBs and galaxy astronomy and cosmology, and close around noon."
+      ]
+    }
+  ]
 }

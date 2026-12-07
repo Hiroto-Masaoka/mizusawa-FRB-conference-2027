@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-08",
+      "text": {
+        "ja": "旅費補助を希望する方の締切(2027年1月10日)、懇親会の費用、プログラムの表示を更新しました。",
+        "en": "Updated the travel-support deadline (January 10, 2027), the reception fee and the program layout."
+      }
+    },
+    {
       "date": "2026-12-07",
       "text": {
         "ja": "概要の文章を改め、「最新の研究」を参加登録の後ろに移しました。観測所への移動の案内を更新しました。",

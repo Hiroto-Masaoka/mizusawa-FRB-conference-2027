@@ -30,8 +30,8 @@
   "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B0%B4%E6%B2%A2VLBI%E8%A6%B3%E6%B8%AC%E6%89%80",
   "registerUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdNjJb6mE4dVzaVKgjccK4RuEej_ckRbI3fFML8wak_gZoenA/viewform",
   "fee": {
-    "ja": "参加費は無料です。懇親会は別途費用がかかります(金額は未定)。",
-    "en": "Participation is free. The reception has a separate fee (amount to be announced)."
+    "ja": "参加費は無料です。懇親会は別途費用がかかります(3000-4000円程度)。",
+    "en": "Participation is free. The reception has a separate fee (about JPY 3,000–4,000)."
   },
   "contact": {
     "name": {
@@ -48,8 +48,8 @@
         "en": "Registration and talk submission (if you request travel support)"
       },
       "date": {
-        "ja": "2026年12月25日(金)",
-        "en": "December 25, 2026"
+        "ja": "2027年1月10日(日)24:00(JST)",
+        "en": "January 10, 2027, 24:00 JST"
       }
     },
     {

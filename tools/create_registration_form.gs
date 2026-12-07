@@ -20,8 +20,8 @@ function createRegistrationForm() {
     'FRB Workshop in Mizusawa\n' +
     '2027年2月17日(水)–19日(金) / February 17–19, 2027\n' +
     '国立天文台 水沢VLBI観測所(岩手県奥州市) / Mizusawa VLBI Observatory, NAOJ\n\n' +
-    '参加費は無料です(懇親会は別途、会費は未定)。講演を希望する方は、タイトルと Abstract も入力してください。\n' +
-    'Participation is free (the reception is separate; the fee is to be announced). ' +
+    '参加費は無料です(懇親会は別途、3000-4000円程度)。講演を希望する方は、タイトルと Abstract も入力してください。\n' +
+    'Participation is free (the reception is separate; the fee is about JPY 3,000–4,000). ' +
     'If you would like to give a talk, please also fill in the title and abstract.\n\n' +
     '入力いただいた情報は、研究会の運営と連絡だけに使います。' +
     'The information is used only to organize the workshop and contact participants.\n' +
@@ -56,12 +56,29 @@ function createRegistrationForm() {
   form.addTextItem().setTitle('講演タイトル / Talk title')
     .setHelpText('発表する方のみ / Only if you will present.');
   form.addParagraphTextItem().setTitle('Abstract')
-    .setHelpText('講演を希望する方のみ / Only if you wish to give a talk.');
+    .setHelpText('講演を希望する方のみ。プログラムへの掲載、ポスター/口頭発表の振り分け、旅費補助の判断材料として使用します。 / Only if you wish to give a talk. It will be used for the program, for assigning oral/poster presentations, and for deciding on travel support.');
 
-  form.addMultipleChoiceItem().setTitle('旅費補助の希望 / Travel support')
+  // 旅費補助の希望 → 「希望する」の人だけ、追加項目のセクションへ進む
+  var travel = form.addMultipleChoiceItem().setTitle('旅費補助の希望 / Travel support')
     .setHelpText('補助には限りがあります。詳細と選考は、後日お知らせします。 / Support is limited; details will follow.')
-    .setChoiceValues(['希望する / Yes', '希望しない / No', 'オンライン参加のため該当なし / Not applicable (online)'])
     .setRequired(true);
+  var travelPage = form.addPageBreakItem().setTitle('旅費補助の希望者への追加項目 / Additional questions for travel support');
+  form.addTextItem().setTitle('所属機関の最寄り駅 / Nearest station to your institution').setRequired(true);
+  form.addTextItem().setTitle('出張予定の日程 / Planned travel dates')
+    .setHelpText('例:2月16日(火)–2月19日(金) / e.g. Feb 16 – Feb 19')
+    .setRequired(true);
+  form.addParagraphTextItem().setTitle('想定している経路 / Planned route')
+    .setHelpText('旅費計算経路に間違いがないか参考にさせて頂きます。 / We will use this to check that the travel-cost route is correct.')
+    .setRequired(true);
+  form.addMultipleChoiceItem().setTitle('航空機による移動を含みますか / Does your trip include air travel?')
+    .setChoiceValues(['含む / Yes', '含まない / No'])
+    .setRequired(true);
+  var restPage = form.addPageBreakItem().setTitle('その他 / Other');
+  travel.setChoices([
+    travel.createChoice('希望する / Yes'),
+    travel.createChoice('希望しない / No', restPage),
+    travel.createChoice('オンライン参加のため該当なし / Not applicable (online)', restPage)
+  ]);
 
   form.addMultipleChoiceItem().setTitle('けやき会館(観測所の宿泊施設)の希望 / Keyaki Kaikan (observatory guest house)')
     .setHelpText('人数に限りがあるため、旅費補助を受ける方と学生を優先します。 / Space is limited; priority goes to participants with travel support and to students.')
@@ -69,14 +86,14 @@ function createRegistrationForm() {
     .setRequired(true);
 
   form.addMultipleChoiceItem().setTitle('懇親会への参加希望 / Reception')
-    .setHelpText('日時・場所・会費は未定です。 / Date, place and fee are to be announced.')
+    .setHelpText('1日目(2月17日)18:30–20:30、鬼剣舞水沢店。会費は3000-4000円程度です。 / Day 1 (Feb 17), 18:30–20:30, Onikenbai Mizusawa. The fee is about JPY 3,000–4,000.')
     .setChoiceValues(['参加したい / Yes', '参加しない / No', '未定 / Undecided'])
     .setRequired(true);
 
-  form.addMultipleChoiceItem().setTitle('参加者一覧への氏名・所属の掲載 / Listing on the public participant list')
-    .setHelpText('ウェブサイトの参加者一覧に、氏名と所属だけを載せてよいかをお答えください。メールアドレスは載せません。 / May we list your name and affiliation (never your email) on the website?')
-    .setChoiceValues(['掲載してよい / Yes', '掲載しない / No'])
-    .setRequired(true);
+  // 登録者は全員、参加者一覧に氏名・所属を掲載する。希望しない人だけチェックする
+  form.addCheckboxItem().setTitle('参加者一覧への掲載 / Participant list')
+    .setHelpText('登録された方の氏名・所属は、ウェブサイトの参加者一覧に掲載します(メールアドレスは載せません)。 / The names and affiliations of registrants are listed on the website (never your email).')
+    .setChoiceValues(['参加者リストに名前の掲載を希望しない場合はチェックしてください。(Please check this box if you do not wish to have your name listed in the participant list.)']);
 
   // 回答をスプレッドシートに集める(実行したアカウントのドライブに作られる)
   var sheet = SpreadsheetApp.create('FRB Workshop 2027 — 参加登録の回答');

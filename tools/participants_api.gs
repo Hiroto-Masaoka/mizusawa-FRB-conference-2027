@@ -1,7 +1,7 @@
 /**
  * 参加者一覧を、サイトへ自動で渡す Google Apps Script(回答スプレッドシートに付ける)
  *
- * 渡すのは、「掲載してよい」と答えた人の氏名・所属と、そのうち発表する人の講演タイトルだけです。メールアドレスなどは出ません。
+ * 渡すのは、登録者のうち「掲載を希望しない」にチェックしていない人の氏名・所属と、そのうち発表する人の講演タイトルだけです。メールアドレスなどは出ません。
  *
  * 設定(初回だけ):
  *   1. 登録フォームの回答スプレッドシートを開く → 拡張機能 → Apps Script
@@ -40,8 +40,11 @@ function doGet(e) {
     var p = cPres >= 0 ? String(rows[r][cPres]).trim() : '';
     return t !== '' && p.indexOf('発表しない') !== 0 && !/^no presentation/i.test(p);
   }
+  // 登録者は全員掲載する。「掲載を希望しない」にチェックした人だけ除く。
+  // 以前の形式(掲載してよい / Yes、掲載しない / No)の回答も、そのまま扱う。
   function agreed(v) {
     var s = String(v).trim();
+    if (s === '') return true;
     return s.indexOf('掲載してよい') === 0 || /^yes\b/i.test(s);
   }
   if (e && e.parameter && e.parameter.debug) {

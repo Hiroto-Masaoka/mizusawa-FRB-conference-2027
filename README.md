@@ -38,3 +38,12 @@ FRB Workshop in Mizusawa(2027年2月、国立天文台 水沢VLBI観測所)の�
 
 ## 参加者一覧の自動更新
 `tools/participants_api.gs` を回答スプレッドシートの Apps Script に貼り、ウェブアプリとしてデプロイする(手順はファイル先頭)。出てきたURLを `data/participants.json` の `endpoint` に入れて build・push すると、以後はフォームの回答から自動で一覧が変わる。出るのは「掲載してよい」と答えた人の氏名と所属だけ。
+
+## プログラムの表示を切り替える
+
+`data/program.json` の `mode` で切り替えます。
+
+- `"outline"`: 日ごとの議論の主題だけを表示する(現在)。文は `outline` に書く。
+- `"detailed"`: 時刻つきの時間割(タブ、時間軸、セッションの説明)を表示する。講演者が決まったら、`days` の内容を更新してこちらに切り替える。
+
+以前の時間割は、git タグ `program-timetable-v1` にも保存してあります。
