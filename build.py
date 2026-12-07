@@ -593,6 +593,8 @@ def main():
     (ROOT / "assets").mkdir(exist_ok=True)
     shutil.copyfile(ROOT / "src" / "style.css", ROOT / "assets" / "style.css")
     shutil.copyfile(ROOT / "src" / "main.js", ROOT / "assets" / "main.js")
+    if (ROOT / "src" / "img").is_dir():
+        shutil.copytree(ROOT / "src" / "img", ROOT / "assets" / "img", dirs_exist_ok=True)
     (ROOT / ".nojekyll").write_text("", encoding="utf-8")
     print("built: index.html, privacy/index.html, assets/")
 

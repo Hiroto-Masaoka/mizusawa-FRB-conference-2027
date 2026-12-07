@@ -9,9 +9,9 @@
       "year": 2026,
       "summary_ja": "第2期CHIME/FRBカタログとIceCubeのニュートリノ警報を時間・位置で照合。有意なFRBとの対応は見つからず、ニュートリノと電波の光度比に上限を与えた。",
       "summary_en": "Cross-matches the Second CHIME/FRB Catalogue with IceCube neutrino alerts in time and position. No significant association is found, and upper limits are set on the neutrino-to-radio luminosity ratio of FRBs.",
-      "figure": "",
-      "figure_credit": "",
-      "figure_alt": "",
+      "figure": "assets/img/masaoka-2026.png",
+      "figure_credit": "Figure: Masaoka et al. (2026), CC BY 4.0",
+      "figure_alt": "観測されたニュートリノとFRBの時間差に対する偶然確率と有意度(解析解とモンテカルロ)",
       "links": {
         "arxiv": "https://arxiv.org/abs/2603.24983"
       },
@@ -27,9 +27,9 @@
       "year": 2026,
       "summary_ja": "せいめい望遠鏡の高速撮像装置IMONYで、カニパルサーを1週間連日観測。うち2夜は臼田64m電波望遠鏡と同時に観測し、巨大電波パルスの到来時刻をS帯とX帯で特定した。",
       "summary_en": "A week of nightly optical observations of the Crab pulsar with IMONY on the Seimei telescope, including two nights simultaneous with the Usuda 64 m radio telescope; arrival times of giant radio pulses are identified in the S and X bands.",
-      "figure": "",
-      "figure_credit": "",
-      "figure_alt": "",
+      "figure": "assets/img/hashiyama-2026.jpg",
+      "figure_credit": "Figure: Hashiyama et al. (2026), CC BY",
+      "figure_alt": "かにパルサー主パルスのピーク時刻の7日間の変化",
       "links": {
         "arxiv": "https://arxiv.org/abs/2603.18500"
       },
@@ -63,9 +63,9 @@
       "year": 2026,
       "summary_ja": "磁化した電子・陽電子プラズマでの誘導散乱を粒子シミュレーションで検証し、マグネター磁気圏のFRBに応用。密度が高いと強く散乱され、低いと散乱が飽和してFRBが脱出できることを示した。",
       "summary_en": "Induced scattering in magnetized pair plasma is tested with particle-in-cell simulations and applied to FRBs in magnetar magnetospheres: at high density the burst is strongly scattered, while at lower density the scattering saturates and the burst escapes.",
-      "figure": "",
-      "figure_credit": "",
-      "figure_alt": "",
+      "figure": "assets/img/nishiura-2026.png",
+      "figure_credit": "Figure: Nishiura et al. (2026), CC0 1.0",
+      "figure_alt": "誘導コンプトン散乱と誘導ブリルアン散乱の成長率の比較(PICシミュレーションと分散関係)",
       "links": {
         "arxiv": "https://arxiv.org/abs/2601.18865"
       },
