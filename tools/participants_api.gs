@@ -1,7 +1,7 @@
 /**
  * 参加者一覧を、サイトへ自動で渡す Google Apps Script(回答スプレッドシートに付ける)
  *
- * 渡すのは、「掲載してよい」と答えた人と、発表する人(講演タイトルを入力した人)の氏名・所属・講演タイトルだけです。メールアドレスなどは出ません。
+ * 渡すのは、「掲載してよい」と答えた人の氏名・所属と、そのうち発表する人の講演タイトルだけです。メールアドレスなどは出ません。
  *
  * 設定(初回だけ):
  *   1. 登録フォームの回答スプレッドシートを開く → 拡張機能 → Apps Script
@@ -54,9 +54,9 @@ function doGet(e) {
     })).setMimeType(ContentService.MimeType.JSON);
   }
   var list = [], seen = {};
-  if (cName >= 0 && cAff >= 0) {
+  if (cName >= 0 && cAff >= 0 && cOk >= 0) {
     for (var r = 1; r < rows.length; r++) {
-      if (!(presenting(r) || (cOk >= 0 && agreed(rows[r][cOk])))) continue;
+      if (!agreed(rows[r][cOk])) continue;
       var name = String(rows[r][cName]).replace(/\s+/g, ' ').trim().slice(0, 80);
       var aff = String(rows[r][cAff]).replace(/\s+/g, ' ').trim().slice(0, 120);
       // 講演タイトルは発表者だけ。発表しない人のタイトル欄は、入力があっても載せない

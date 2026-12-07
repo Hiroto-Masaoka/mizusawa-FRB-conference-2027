@@ -73,8 +73,8 @@ function createRegistrationForm() {
     .setChoiceValues(['参加したい / Yes', '参加しない / No', '未定 / Undecided'])
     .setRequired(true);
 
-  form.addMultipleChoiceItem().setTitle('参加者一覧への氏名・所属の掲載(発表者を除く) / Listing on the public participant list (except presenters)')
-    .setHelpText('ウェブサイトの参加者一覧に、氏名と所属だけを載せてよいかをお答えください。メールアドレスは載せません。発表する方は、この回答にかかわらず、氏名・所属・講演タイトルを掲載します。 / May we list your name and affiliation (never your email) on the website? Presenters are listed with their talk title regardless of this answer.')
+  form.addMultipleChoiceItem().setTitle('参加者一覧への氏名・所属の掲載 / Listing on the public participant list')
+    .setHelpText('ウェブサイトの参加者一覧に、氏名と所属だけを載せてよいかをお答えください。メールアドレスは載せません。 / May we list your name and affiliation (never your email) on the website?')
     .setChoiceValues(['掲載してよい / Yes', '掲載しない / No'])
     .setRequired(true);
 
