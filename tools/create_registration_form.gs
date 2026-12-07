@@ -33,6 +33,8 @@ function createRegistrationForm() {
 
   form.addTextItem().setTitle('氏名 / Name').setRequired(true);
   form.addTextItem().setTitle('所属機関 / Affiliation').setRequired(true);
+  form.addTextItem().setTitle('部局・研究室 / Department')
+    .setHelpText('任意 / Optional');
   form.addTextItem().setTitle('役職・学年 / Position')
     .setHelpText('例:教授、研究員、博士課程2年 / e.g. Professor, Postdoc, PhD student (year)')
     .setRequired(true);
@@ -48,12 +50,11 @@ function createRegistrationForm() {
     .setRequired(true);
 
   form.addMultipleChoiceItem().setTitle('発表の希望 / Presentation')
-    .setHelpText('口頭発表は1/20まで、ポスター発表は2/10までにお申し込みください。学生の口頭発表も歓迎しますが、調整のうえポスターをお願いする場合があります。 / Oral by Jan 20, poster by Feb 10. Student talks are welcome; we may ask for a poster depending on the schedule.')
     .setChoiceValues(['口頭発表 / Oral', 'ポスター発表 / Poster', '口頭・ポスターどちらでも / Either', '発表しない / No presentation'])
     .setRequired(true);
 
   form.addTextItem().setTitle('講演タイトル / Talk title')
-    .setHelpText('発表する方のみ / Only if you will present.');
+    .setHelpText('発表する方のみ。氏名・所属とともに、ウェブサイトに掲載します。 / Only if you will present. It will be published on the website with your name and affiliation.');
   form.addParagraphTextItem().setTitle('Abstract')
     .setHelpText('講演を希望する方のみ / Only if you wish to give a talk.');
 
@@ -72,8 +73,8 @@ function createRegistrationForm() {
     .setChoiceValues(['参加したい / Yes', '参加しない / No', '未定 / Undecided'])
     .setRequired(true);
 
-  form.addMultipleChoiceItem().setTitle('参加者一覧への氏名・所属の掲載 / Listing on the public participant list')
-    .setHelpText('ウェブサイトの参加者一覧に、氏名と所属だけを載せてよいかをお答えください。メールアドレスは載せません。 / May we list your name and affiliation (never your email) on the website?')
+  form.addMultipleChoiceItem().setTitle('参加者一覧への氏名・所属の掲載(発表者を除く) / Listing on the public participant list (except presenters)')
+    .setHelpText('ウェブサイトの参加者一覧に、氏名と所属だけを載せてよいかをお答えください。メールアドレスは載せません。発表する方は、この回答にかかわらず、氏名・所属・講演タイトルを掲載します。 / May we list your name and affiliation (never your email) on the website? Presenters are listed with their talk title regardless of this answer.')
     .setChoiceValues(['掲載してよい / Yes', '掲載しない / No'])
     .setRequired(true);
 

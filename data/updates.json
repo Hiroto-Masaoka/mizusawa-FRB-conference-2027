@@ -3,6 +3,13 @@
     {
       "date": "2026-12-07",
       "text": {
+        "ja": "概要の文章を改め、「最新の研究」を参加登録の後ろに移しました。観測所への移動の案内を更新しました。",
+        "en": "Revised the overview, moved Latest Research below Registration, and updated the note on getting to the observatory."
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "text": {
         "ja": "水沢ガイドに夏油高原スキー場を追加し、研究集会の助成番号を更新しました。",
         "en": "Added Getokogen Ski Resort to the Mizusawa guide and updated the grant number."
       }

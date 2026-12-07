@@ -79,15 +79,15 @@ def mins(t):
 # ---------- header / menu ----------
 NAV = [
     ("about", {"ja": "概要", "en": "About"}),
-    ("research", {"ja": "最新の研究", "en": "Research"}),
     ("program", {"ja": "プログラム", "en": "Program"}),
     ("speakers", {"ja": "招待講演者", "en": "Speakers"}),
     ("participants", {"ja": "参加者", "en": "Participants"}),
     ("register", {"ja": "参加登録", "en": "Register"}),
+    ("research", {"ja": "最新の研究", "en": "Research"}),
     ("guide", {"ja": "水沢ガイド", "en": "Guide"}),
     ("organizers", {"ja": "世話人", "en": "Organizers"}),
 ]
-HEADER_NAV = ["about", "research", "program", "speakers", "guide"]
+HEADER_NAV = ["about", "program", "speakers", "guide"]
 
 
 def header():
@@ -199,10 +199,10 @@ def about():
   {room(1, "概要", "About")}
   <div class="about-grid">
     <div class="about-lead">
-      <h2 id="about-h" class="lead">{L({"ja": "観測と理論を、同じ机に。", "en": "Observation and theory, at the same table."})}</h2>
-      <p>{L({"ja": "FRBは、遠い宇宙から突然届く、ミリ秒の明るい電波パルスです。いつどこで起こるかわからないため、サーベイ望遠鏡で見つけ、大きな望遠鏡で追観測することが欠かせません。台湾とNAOJなどが進めるBURSTTは、北天のほぼ全域を見渡すFRBサーベイ装置で、国内の電波望遠鏡と連携した新たな観測機会を創出します。", "en": "A fast radio burst is a millisecond-long, very bright radio pulse that arrives suddenly from the distant universe. Because no one knows when or where one will occur, it must be found by a survey telescope and then followed up by larger telescopes. BURSTT, led by teams in Taiwan, NAOJ and elsewhere, is an FRB survey instrument covering nearly the whole northern sky, and it creates new observing opportunities in cooperation with radio telescopes in Japan."})}</p>
+      <h2 id="about-h" class="lead">{L({"ja": "研究会の趣旨", "en": "Purpose"})}</h2>
+      <p>{L({"ja": "高速電波バースト(FRB)は、継続時間がミリ秒程度の明るい電波パルスで、その起源と放射機構は未解明です。発生の時刻と位置を予測できないため、広い視野で探索する装置と、位置決定や追観測を担う望遠鏡との連携が欠かせません。近年はBURSTTをはじめとする新たなサーベイ装置の整備が進み、国内でも、FRBの観測を継続的に行い、理論研究や多波長観測と結びつける体制を整える好機を迎えています。", "en": "Fast radio bursts (FRBs) are bright radio pulses lasting about a millisecond, and their origin and emission mechanism remain unresolved. Because neither the time nor the position of a burst can be predicted, wide-field survey instruments must work together with telescopes that provide precise localization and follow-up. With new survey instruments such as BURSTT being developed, this is a good time for Japan to establish a framework for continuous FRB observations that connects with theory and multiwavelength studies."})}</p>
+      <p>{L({"ja": "本研究会では、国内外のFRB観測の現状、BURSTTを軸とした追観測の枠組み、多波長観測、コンパクト天体と放射機構の理論、銀河天文学・宇宙論との接点を取り上げ、観測と理論の両面から議論します。国内の電波望遠鏡と連携した観測機会の創出と、新たな共同研究の端緒となることを目指します。学生・若手研究者の発表を歓迎します。", "en": "The workshop covers the current state of FRB observations in Japan and abroad, a follow-up framework centered on BURSTT, multiwavelength observations, theories of compact objects and emission mechanisms, and connections to galaxy astronomy and cosmology, discussed from both observational and theoretical viewpoints. We aim to create new observing opportunities in cooperation with radio telescopes in Japan and to start new collaborations. Presentations by students and early-career researchers are welcome."})}</p>
       <p class="muted lang-note">{L({"ja": "使用言語:日本語(このサイトは英語も併記しています)", "en": "Language of the workshop: Japanese (this site also provides English)"})}</p>
-      <p>{L({"ja": "この研究会は、観測と理論の両方を主題にした、国内では前例の少ない集まりです。学生や若手の発表を歓迎し、議論の時間を各セッションの終わりにしっかり取ります。", "en": "This workshop puts observation and theory side by side, which has rarely been done in Japan. Students and early-career researchers are warmly invited to present, and every session ends with ample time for discussion."})}</p>
     </div>
     <aside class="about-aside">
       <h3>{L({"ja": "目的", "en": "Goals"})}</h3>
@@ -248,7 +248,7 @@ def research_section():
     return f'''
 <section class="sec research night" id="research" aria-labelledby="research-h">
   <div class="night-in">
-  {room(2, "最新の研究", "Latest Research")}
+  {room(6, "最新の研究", "Latest Research")}
   <div class="research-head">
     <h2 id="research-h" class="lead">{L({"ja": "日本のコミュニティの、最近の成果", "en": "Recent results from the Japanese community"})}</h2>
     <div class="car-ctl">
@@ -303,7 +303,7 @@ def program_section():
         f'<li><span class="sw sw-{k}"></span>{L(KIND_LABEL[k])}</li>' for k in ("obs", "theory", "poster", "excursion", "break"))
     return f'''
 <section class="sec program" id="program" aria-labelledby="program-h">
-  {room(3, "プログラム", "Program")}
+  {room(2, "プログラム", "Program")}
   <div class="program-head">
     <h2 id="program-h" class="lead">{L({"ja": "3日間の流れ", "en": "Three days"})}</h2>
   </div>
@@ -340,7 +340,7 @@ def speakers_section():
         cards.append(f'<li class="sp">{photo}<h3>{e(s["name"])}</h3>{detail}</li>')
     return f'''
 <section class="sec speakers" id="speakers" aria-labelledby="speakers-h">
-  {room(4, "招待講演者", "Invited speakers")}
+  {room(3, "招待講演者", "Invited speakers")}
   <h2 id="speakers-h" class="lead">{L({"ja": "招待講演者", "en": "Invited speakers"})}</h2>
   <p class="note">{L({"ja": "お引き受けいただいた8名です(敬称略)。", "en": "The eight researchers who have agreed to speak."})}</p>
   <ul class="sp-grid">{"".join(cards)}</ul>
@@ -363,18 +363,18 @@ def participants_section():
     attrs = f' data-endpoint="{e(endpoint)}"' if endpoint else ""
     hid = lambda cond: " hidden" if cond else ""
     body = (f'<div id="plist"{attrs}>'
-            f'<p class="empty" id="p-empty"{hid(bool(ps))}>{L({"ja": "参加登録が始まったら、掲載に同意された方のお名前と所属をここに表示します。", "en": "Once registration opens, the names and affiliations of participants who agree to be listed will appear here."})}</p>'
+            f'<p class="empty" id="p-empty"{hid(bool(ps))}>{L({"ja": "参加登録が始まったら、掲載に同意された方と発表者のお名前と所属をここに表示します。", "en": "Once registration opens, the names and affiliations of participants who agree to be listed, and of presenters, will appear here."})}</p>'
             f'<div id="p-live"{hid(not ps)}>'
-            f'<p class="count"><strong id="p-count">{len(ps)}</strong> {L({"ja": "名が掲載に同意されています", "en": "participants have agreed to be listed"})}</p>'
+            f'<p class="count"><strong id="p-count">{len(ps)}</strong> {L({"ja": "名を掲載しています", "en": "participants listed"})}</p>'
             f'<div class="tbl-wrap"><table class="tbl"><thead><tr><th>{L({"ja": "氏名", "en": "Name"})}</th>'
             f'<th>{L({"ja": "所属", "en": "Affiliation"})}</th><th>{L({"ja": "講演タイトル", "en": "Talk title"})}</th></tr></thead><tbody id="p-body">{rows}</tbody></table></div>'
             f'</div></div>')
     return f'''
 <section class="sec participants" id="participants" aria-labelledby="participants-h">
-  {room(5, "参加者", "Participants")}
+  {room(4, "参加者", "Participants")}
   <h2 id="participants-h" class="lead">{L({"ja": "参加者", "en": "Who is coming"})}</h2>
   {body}
-  <p class="note">{L({"ja": "掲載を希望した方だけを表示します。取り下げは", "en": "Only people who opted in are shown. To be removed, write to"})} <a href="mailto:{e(ev["contact"]["email"])}">{e(ev["contact"]["email"])}</a>
+  <p class="note">{L({"ja": "掲載に同意された方と、発表を申し込まれた方を表示します。取り下げ・訂正は", "en": "People who agreed to be listed and presenters are shown. To be removed or corrected, write to"})} <a href="mailto:{e(ev["contact"]["email"])}">{e(ev["contact"]["email"])}</a>
   {L({"ja": "までご連絡ください。", "en": "."})} <a href="privacy/index.html">{L({"ja": "個人情報の取り扱い", "en": "Privacy"})}</a></p>
 </section>'''
 
@@ -392,7 +392,7 @@ def register_section():
     return f'''
 <section class="sec register night-band" id="register" aria-labelledby="register-h">
   <div class="reg-in">
-  {room(6, "参加登録", "Registration")}
+  {room(5, "参加登録", "Registration")}
   <h2 id="register-h" class="lead">{L({"ja": "参加登録", "en": "Registration"})}</h2>
   <dl class="reg-list">
     {"".join(dl(d["label"], d["date"]) for d in ev["deadlines"])}
@@ -467,7 +467,7 @@ def guide_section():
       <p>{L(ev["venue"])}</p>
       <p class="muted">{L(ev["venueNote"])}</p>
       <p><a href="{e(ev["mapUrl"])}" rel="noopener" target="_blank">{L({"ja": "Googleマップで開く(新しいタブ)", "en": "Open in Google Maps (new tab)"})}</a></p>
-      <p class="muted">{L({"ja": "交通手段と所要時間は、後日掲載します。", "en": "Transport options and travel times will be posted later."})}</p>
+      <p class="muted">{L({"ja": "宿泊施設から観測所へは、徒歩またはタクシーをお勧めします。バスは運行本数が限られています。", "en": "From your hotel to the observatory, we recommend walking or taking a taxi. Buses run infrequently."})}</p>
     </article>
     <article id="stay" class="g-card g-wide">
       <h3>{L({"ja": "宿泊", "en": "Accommodation"})}</h3>
@@ -478,7 +478,7 @@ def guide_section():
       </div>
       <h4 class="g-sub">{L({"ja": "水沢の宿泊施設", "en": "Hotels in Mizusawa"})}</h4>
       <ul class="places">{hotel_rows()}</ul>
-      <p class="muted g-src">{L({"ja": "施設の選定と地図はGoogleマップによります。料金・空室・予約は各施設でご確認ください。2月は雪の可能性があり、観測所までの移動手段は後日掲載します。", "en": "Places and maps come from Google Maps. Please check rates, availability and booking with each facility. February can be snowy; how to get to the observatory will be posted later."})}</p>
+      <p class="muted g-src">{L({"ja": "施設の選定と地図はGoogleマップによります。料金・空室・予約は各施設でご確認ください。", "en": "Places and maps come from Google Maps. Please check rates, availability and booking with each facility."})}</p>
     </article>
     <article id="food" class="g-card g-wide">
       <h3>{L({"ja": "おすすめの食事", "en": "Where to eat"})}</h3>
@@ -584,15 +584,15 @@ def main():
     title_en = f'{ev["title"]["en"]}: {ev["subtitle"]["en"]}'
     desc_ja = "観測と理論の両面からFRB・パルサー研究を語り合う、国内の研究会。2027年2月17日〜19日、国立天文台 水沢VLBI観測所(岩手県奥州市)。"
     desc_en = "A Japanese workshop on FRBs and pulsars, bringing observation and theory together. February 17-19, 2027, at Mizusawa VLBI Observatory, NAOJ (Oshu, Iwate)."
-    body = (header() + '<main id="main">' + hero() + about() + research_section() + program_section()
-            + speakers_section() + participants_section() + register_section() + guide_section()
+    body = (header() + '<main id="main">' + hero() + about() + program_section()
+            + speakers_section() + participants_section() + register_section() + research_section() + guide_section()
             + organizers_section() + "</main>" + footer())
     (ROOT / "index.html").write_text(page(body, title_ja, title_en, desc_ja, desc_en), encoding="utf-8")
 
     privacy_body = (header().replace('href="#', 'href="../index.html#') + '<main id="main" class="doc">' + f'''
 <section class="sec doc-in">
   <h1 class="lead">{L({"ja": "個人情報の取り扱い", "en": "Privacy"})}</h1>
-  <p>{L({"ja": "参加者一覧には、掲載に同意された方の氏名・所属と、講演を申し込まれた方の講演タイトルだけを表示します。メールアドレスなどの連絡先や、登録フォームのその他の回答は、このサイトに載せません。", "en": "The participant list shows only the name, affiliation and (for those who submit a talk) the talk title of people who agreed to be listed. Email addresses and other answers from the registration form are never shown on this site."})}</p>
+  <p>{L({"ja": "参加者一覧には、掲載に同意された方の氏名・所属と、発表を申し込まれた方の氏名・所属・講演タイトルだけを表示します。メールアドレスなどの連絡先や、登録フォームのその他の回答は、このサイトに載せません。", "en": "The participant list shows only the name and affiliation of people who agreed to be listed, and the name, affiliation and talk title of presenters. Email addresses and other answers from the registration form are never shown on this site."})}</p>
   <p>{L({"ja": "掲載の取り下げ、訂正は、世話人へメールでご連絡ください。確認でき次第、速やかに反映します。", "en": "To be removed or corrected, email the organizers. Changes are made promptly once confirmed."})}</p>
   <p>{L({"ja": "参加者一覧は、登録フォームの回答からGoogle Apps Scriptを通して自動で表示されます。一覧を開いたとき、お使いのブラウザがGoogleのサーバーに接続します。", "en": "The participant list is generated automatically from the registration form through Google Apps Script. When the list loads, your browser connects to Google's servers."})}</p>
   <p>{L({"ja": "このサイトはアクセス解析やCookieを使いません。", "en": "This site uses no analytics and no cookies."})}</p>
