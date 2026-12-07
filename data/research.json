@@ -29,7 +29,7 @@
       "summary_en": "A week of nightly optical observations of the Crab pulsar with IMONY on the Seimei telescope, including two nights simultaneous with the Usuda 64 m radio telescope; arrival times of giant radio pulses are identified in the S and X bands.",
       "figure": "assets/img/hashiyama-2026.jpg",
       "figure_credit": "Figure: Hashiyama et al. (2026), CC BY",
-      "figure_alt": "かにパルサー主パルスのピーク時刻の7日間の変化",
+      "figure_alt": "かにパルサーの自転数に対する統計的有意度。時間ビン幅1 ms・500 μs・100 μsの比較",
       "links": {
         "arxiv": "https://arxiv.org/abs/2603.18500"
       },
