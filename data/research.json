@@ -81,9 +81,9 @@
       "year": 2026,
       "summary_ja": "直線偏波の強い電磁波が電子・陽電子プラズマ中で受ける誘導散乱を調べた。FRBの伝播を理解するうえで重要な過程である。",
       "summary_en": "A study of induced scattering of linearly polarized strong electromagnetic waves in pair plasmas, a process important for understanding the propagation of FRBs.",
-      "figure": "",
-      "figure_credit": "",
-      "figure_alt": "",
+      "figure": "assets/img/iwamoto-2026.png",
+      "figure_credit": "Figure: Iwamoto et al. (2026), CC BY 4.0",
+      "figure_alt": "入射波の振幅a0に対する、最大成長率と散乱波の波数(シミュレーションと線形理論)",
       "links": {
         "arxiv": "https://arxiv.org/abs/2604.15798"
       },
