@@ -39,11 +39,10 @@ function createRegistrationForm() {
     .setHelpText('例:教授、研究員、博士課程2年 / e.g. Professor, Postdoc, PhD student (year)')
     .setRequired(true);
 
-  var emailValidation = FormApp.createTextValidation()
-    .setHelpText('メールアドレスの形式で入力してください / Please enter a valid email address')
-    .requireTextIsEmail()
-    .build();
-  form.addTextItem().setTitle('Email').setValidation(emailValidation).setRequired(true);
+  // メールアドレスは、フォーム標準の「メールアドレスを収集する(回答者からの入力)」で集める。
+  // 回答のコピーを送る設定(リクエストされた場合)は、スクリプトからは設定できないため、フォームの「設定 → 回答」で手動で行う。
+  form.setCollectEmail(true);
+  form.setEmailCollectionType(FormApp.EmailCollectionType.RESPONDER_INPUT);
 
   form.addMultipleChoiceItem().setTitle('参加の方法 / Attendance')
     .setChoiceValues(['現地(水沢) / In person', 'オンライン / Online'])
