@@ -20,8 +20,8 @@ function createRegistrationForm() {
     'FRB Workshop in Mizusawa\n' +
     '2027年2月17日(水)–19日(金) / February 17–19, 2027\n' +
     '国立天文台 水沢VLBI観測所(岩手県奥州市) / Mizusawa VLBI Observatory, NAOJ\n\n' +
-    '参加費は無料です(懇親会は別途、会費6000円・学生3000円)。講演を希望する方は、タイトルと Abstract も入力してください。\n' +
-    'Participation is free (the reception is separate; the fee is JPY 6,000, students JPY 3,000). ' +
+    '参加費は無料です(懇親会は別途、会費6000円(学生3000円)程度を予定)。講演を希望する方は、タイトルと Abstract も入力してください。\n' +
+    'Participation is free (the reception is separate; the fee is expected to be about JPY 6,000, students JPY 3,000). ' +
     'If you would like to give a talk, please also fill in the title and abstract.\n\n' +
     '入力いただいた情報は、研究会の運営と連絡だけに使います。' +
     'The information is used only to organize the workshop and contact participants.\n' +
@@ -86,7 +86,7 @@ function createRegistrationForm() {
     .setRequired(true);
 
   form.addMultipleChoiceItem().setTitle('懇親会への参加希望 / Reception')
-    .setHelpText('1日目(2月17日)18:30–20:30、鬼剣舞水沢店。会費は6000円、学生は3000円です。 / Day 1 (Feb 17), 18:30–20:30, Onikenbai Mizusawa. The fee is JPY 6,000 (students JPY 3,000).')
+    .setHelpText('1日目(2月17日)18:30–20:30、鬼剣舞水沢店。会費は6000円(学生3000円)程度を予定しています。 / Day 1 (Feb 17), 18:30–20:30, Onikenbai Mizusawa. The fee is expected to be about JPY 6,000 (students JPY 3,000).')
     .setChoiceValues(['参加したい / Yes', '参加しない / No', '未定 / Undecided'])
     .setRequired(true);
 
