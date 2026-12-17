@@ -229,7 +229,7 @@ html[data-lang="en"] .s-main h3 { font-family: var(--serif-en); }
 .sp:nth-child(4n+2) .mono-plate { background: var(--cyan-text); }
 .sp:nth-child(4n+3) .mono-plate { background: var(--violet); }
 .sp:nth-child(4n) .mono-plate { background: var(--blue); }
-.sp img { width: 100%; aspect-ratio: 5/4; object-fit: cover; display: block; }
+.sp img { width: 100%; height: auto; aspect-ratio: 5/4; object-fit: cover; display: block; }
 .sp-credit { display: block; font-size: .72rem; color: var(--ink-2); }
 .sp-tba, .sp-aff, .sp-talk { font-size: .88rem; line-height: 1.7; color: var(--ink-2); }
 @media (min-width: 760px) { .sp-grid { grid-template-columns: repeat(4, 1fr); gap: 40px 24px; } .sp:nth-child(even) { margin-top: 24px; } }
