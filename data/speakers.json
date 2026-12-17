@@ -33,7 +33,9 @@
       "talkDraft": {
         "ja": "SKA",
         "en": "SKA"
-      }
+      },
+      "photo": "assets/img/sp-akahori.jpg",
+      "photoCredit": ""
     },
     {
       "name": "小林秀行",
