@@ -29,7 +29,7 @@
       "summary_en": "Oxygen abundances are measured for 31 FRB host galaxies at redshifts 0.04–0.98 and compared with a control sample of star-forming galaxies. The hosts span a wide metallicity range with no clear lower bound, suggesting that FRB progenitors can form in environments of any metallicity.",
       "figure": "assets/img/yamasaki-2026.jpg",
       "figure_credit": "Figure: Yamasaki et al. (2026), reproduced with the authors' permission",
-      "figure_alt": "FRB母銀河のサンプル選択。左:赤方偏移と絶対等級(体積限定サンプル)、右:BPT図(星形成銀河の選択)",
+      "figure_alt": "FRB母銀河の酸素存在比と、恒星質量・星形成率で表した基本金属量関係(FMR)との比較",
       "links": {
         "arxiv": "https://arxiv.org/abs/2508.07688"
       },
