@@ -240,6 +240,8 @@ html[data-lang="en"] .s-main h3 { font-family: var(--serif-en); }
 .tbl { width: 100%; border-collapse: collapse; font-size: .95rem; }
 .tbl th, .tbl td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--hairline); line-height: 1.6; }
 .tbl thead th { font-size: .8rem; color: var(--ink-2); }
+/* 氏名は5文字(姓名の間の空白を含む)まで、折り返さず一列に収める */
+.tbl tbody th { white-space: nowrap; min-width: 6.5em; font-weight: 600; }
 
 /* Register */
 .night-band { background: var(--ink); color: #fff; }

@@ -20,6 +20,24 @@
       "figure_license": "CC BY 4.0(著者本人が承認)"
     },
     {
+      "id": "yamasaki-2026-metallicity",
+      "title": "No Metallicity Preference in Fast Radio Burst Host Galaxies",
+      "authors": "Yamasaki, S., Hashimoto, T., Kusakabe, H., Goto, T.",
+      "venue": "The Astrophysical Journal Letters (arXiv:2508.07688)",
+      "year": 2026,
+      "summary_ja": "赤方偏移0.04–0.98にあるFRB母銀河31個の酸素存在比を測り、対照サンプルの星形成銀河と比較した。母銀河の金属量は広い範囲に分布し、明確な下限は見られない。FRBの起源天体は、金属量によらずに生まれうることを示唆する。",
+      "summary_en": "Oxygen abundances are measured for 31 FRB host galaxies at redshifts 0.04–0.98 and compared with a control sample of star-forming galaxies. The hosts span a wide metallicity range with no clear lower bound, suggesting that FRB progenitors can form in environments of any metallicity.",
+      "figure": "assets/img/yamasaki-2026.jpg",
+      "figure_credit": "Figure: Yamasaki et al. (2026), reproduced with the authors' permission",
+      "figure_alt": "FRB母銀河のサンプル選択。左:赤方偏移と絶対等級(体積限定サンプル)、右:BPT図(星形成銀河の選択)",
+      "links": {
+        "arxiv": "https://arxiv.org/abs/2508.07688"
+      },
+      "source": "curated-2026-12-18",
+      "verified": true,
+      "figure_license": "著者の許諾(主催者が確認)"
+    },
+    {
       "id": "hashiyama-2026-imony",
       "title": "One-week optical observations of pulsed emission from the Crab pulsar with IMONY on the 3.8 m Seimei telescope",
       "authors": "Hashiyama, K., et al.",

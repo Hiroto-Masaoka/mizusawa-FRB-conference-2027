@@ -15,7 +15,9 @@
       "talkDraft": {
         "ja": "日本の低周波電波天文学の展望",
         "en": "Prospects for low-frequency radio astronomy in Japan"
-      }
+      },
+      "photo": "assets/img/sp-honma.jpg",
+      "photoCredit": ""
     },
     {
       "name": "赤堀拓也",
@@ -47,7 +49,9 @@
       "talkDraft": {
         "ja": "低周波VLBIネットワーク",
         "en": "Low-frequency VLBI network"
-      }
+      },
+      "photo": "assets/img/sp-kobayashi.jpg",
+      "photoCredit": ""
     },
     {
       "name": "土屋史紀",
@@ -63,7 +67,9 @@
       "talkDraft": {
         "ja": "飯舘電波望遠鏡を用いた低周波電波天文学",
         "en": "Low-frequency radio astronomy with the Iitate radio telescope"
-      }
+      },
+      "photo": "assets/img/sp-tsuchiya.jpg",
+      "photoCredit": ""
     },
     {
       "name": "岩井一正",
@@ -91,7 +97,9 @@
         "ja": "PTA理論",
         "en": "PTA theory"
       },
-      "url": "https://researchmap.jp/KeitaroTakahashi"
+      "url": "https://researchmap.jp/KeitaroTakahashi",
+      "photo": "assets/img/sp-takahashi.jpg",
+      "photoCredit": ""
     },
     {
       "name": "木坂将太",
@@ -103,7 +111,9 @@
         "ja": "FRB・パルサーの電波理論",
         "en": "Radio theory of FRBs and pulsars"
       },
-      "url": "https://researchmap.jp/kisaka"
+      "url": "https://researchmap.jp/kisaka",
+      "photo": "assets/img/sp-kisaka.jpg",
+      "photoCredit": ""
     },
     {
       "name": "榎戸輝揚",
